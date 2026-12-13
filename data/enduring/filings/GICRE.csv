@@ -1,0 +1,15 @@
+period_end,basis,filed,src,fin,ytd_months,q_revenue,q_pat,q_pbt,q_fin,q_dep,q_oi,q_eps,y_revenue,y_pat,y_pbt,y_fin,y_dep,y_oi,y_eps,y_cfo,equity,equity_owners,borrowings,reserves,paid_up,face,url
+2025-03-31,C,2025-05-26,xbrl,1,12,,,,,,35.04,,,,,,,142.5,,1975.99,47781.96,47781.96,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1451983_26052025101002_WEB.xml
+2025-03-31,S,2025-05-26,xbrl,1,12,,,,,,33.88,,,,,,,143.6,,-770.31,43927.32,43927.32,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1451995_26052025101434_WEB.xml
+2025-06-30,C,2025-08-07,xbrl,0,,,,,,,1.72,,,,,,,,,,,,,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1506142_07082025083817_WEB.xml
+2025-06-30,S,2025-08-07,xbrl,0,,,,,,,2.67,,,,,,,,,,,,,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1506153_07082025084549_WEB.xml
+2025-09-30,C,2025-11-12,xbrl,1,6,,,,,,362.43,,,,,,,364.15,,-206.41,52877.53,52877.53,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1573010_12112025092835_WEB.xml
+2025-09-30,S,2025-11-12,xbrl,1,6,,,,,,363.18,,,,,,,365.86,,-304.8,47851.94,47851.94,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1573009_12112025092817_WEB.xml
+2025-12-31,C,2026-02-07,xbrl,0,9,,,,,,95.65,,,,,,,459.8,,,,,,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1621245_07022026083818_WEB.xml
+2025-12-31,S,2026-02-07,xbrl,0,9,,,,,,97.37,,,,,,,463.22,,,,,,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1621244_07022026083810_WEB.xml
+2026-03-31,C,2026-05-26,xbrl,1,12,,,,,,446.62,,,,,,,906.42,,466.43,58419.24,58419.24,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1673626_26052026101517_WEB.xml
+2026-03-31,S,2026-05-26,xbrl,1,12,,,,,,446.09,,,,,,,909.3,,-653.17,52861.31,52861.31,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1673625_26052026101444_WEB.xml
+2026-06-30,C,2026-08-13,xbrl,0,,,,,,,75.84,,,,,,,,,,,,,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1713415_13082026034923_WEB.xml
+2026-06-30,S,2026-08-13,xbrl,0,,,,,,,77.45,,,,,,,,,,,,,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1713417_13082026034943_WEB.xml
+2026-09-30,C,2026-10-30,xbrl,1,6,,,,,,93.48,,,,,,,169.32,,2384.95,59678.81,59678.81,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1750476_30102026082433_WEB.xml
+2026-09-30,S,2026-10-30,xbrl,1,6,,,,,,94.46,,,,,,,171.9,,208.2,55281.62,55281.62,0,,,,https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_GI_1750474_30102026082326_WEB.xml

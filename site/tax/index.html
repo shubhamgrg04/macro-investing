@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India tax map</title>
+<meta name="description" content="What India's own tax statistics say about company profits, incomes and the budget: collections, advance tax, the corporate profit pool by industry, income tax returns by income band, and collections by state.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <div class="masthead-left">
+      <h1 class="brand">India tax map</h1>
+      <a class="app-link" href="../">Market map</a>
+      <a class="app-link" href="../company/">Company grid</a>
+    </div>
+    <p class="asof" id="asof" aria-live="polite"></p>
+  </div>
+</header>
+
+<div class="shell" id="app" hidden>
+  <aside class="side side-left" aria-label="Choices">
+    <section class="side-group" aria-labelledby="fg-co">
+      <h2 id="fg-co">Companies</h2>
+      <label class="filter"><span class="filter-label">Year of profits</span><select id="f-coyear"></select></label>
+      <label class="filter"><span class="filter-label">Compare with</span><select id="f-cobase"></select></label>
+      <p class="side-note">Sets the year in “Where company profits are made” and “Who makes the profits”.</p>
+    </section>
+    <section class="side-group" aria-labelledby="fg-filers">
+      <h2 id="fg-filers">Income tax returns</h2>
+      <div class="filter">
+        <span class="filter-label" id="lbl-who">Who</span>
+        <div class="seg cols-2" role="group" aria-labelledby="lbl-who" id="f-who"></div>
+      </div>
+      <label class="filter"><span class="filter-label">Assessment year</span><select id="f-ay"></select></label>
+      <p class="side-note">An assessment year is the year after the income was earned: AY 2023-24 covers income of FY 2022-23.</p>
+    </section>
+    <section class="side-group">
+      <p class="side-note">Amounts are in rupees. One lakh crore is ₹1 trillion; one crore is ten million. Financial years run April to March.</p>
+    </section>
+  </aside>
+
+<main class="main">
+  <section class="panel" id="sec-reads" aria-labelledby="reads-title">
+    <div class="panel-head">
+      <h2 id="reads-title">What the tax data says</h2>
+      <p class="sub">The main findings, each worked out from the tables below. Select a finding to go to its section.</p>
+    </div>
+    <ol class="reads" id="reads"></ol>
+  </section>
+
+  <section class="panel" id="sec-ytd" aria-labelledby="ytd-title">
+    <div class="panel-head">
+      <h2 id="ytd-title"></h2>
+      <p class="sub" id="ytd-sub"></p>
+    </div>
+    <dl class="tiles" id="ytd-tiles"></dl>
+    <figure class="chart-fig">
+      <figcaption>Against the Union Budget’s estimate for the year</figcaption>
+      <div id="ytd-budget"></div>
+      <div id="ytd-budget-tv"></div>
+      <p class="note" id="ytd-budget-note"></p>
+    </figure>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption>Net collections so far in the year, ₹ lakh crore</figcaption>
+        <div id="ytd-path" class="chart"></div>
+        <div id="ytd-path-tv"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption>Growth on the same date a year earlier, at each release</figcaption>
+        <div id="ytd-track" class="chart"></div>
+        <div id="ytd-track-tv"></div>
+      </figure>
+    </div>
+    <p class="note" id="ytd-note"></p>
+  </section>
+
+  <section class="panel" id="sec-adv" aria-labelledby="adv-title">
+    <div class="panel-head">
+      <h2 id="adv-title">Advance tax, the earliest official read on this year’s profits</h2>
+      <p class="sub">Companies, and individuals with business or investment income, pay tax on the year’s expected income in four instalments: 15% by 15 June, 45% by 15 September, 75% by 15 December and all of it by 15 March. Corporate advance tax growth is a read on profit growth months before results are filed.</p>
+    </div>
+    <dl class="tiles" id="adv-tiles"></dl>
+    <figure class="chart-fig">
+      <figcaption>Advance tax paid by each instalment date, growth on a year earlier</figcaption>
+      <div id="adv-chart" class="chart"></div>
+      <div id="adv-chart-tv"></div>
+      <p class="note">Each bar compares advance tax paid since 1 April with the same date a year earlier, both taken from the same release. Non-corporate covers individuals, firms and other non-company taxpayers.</p>
+    </figure>
+  </section>
+
+  <section class="panel" id="sec-long" aria-labelledby="long-title">
+    <div class="panel-head">
+      <h2 id="long-title">Thirty years of direct taxes</h2>
+      <p class="sub" id="long-sub"></p>
+      <div class="seg" role="group" aria-label="Show as" id="f-long"></div>
+    </div>
+    <figure class="chart-fig">
+      <figcaption id="long-cap"></figcaption>
+      <div id="long-chart" class="chart"></div>
+      <div id="long-chart-tv"></div>
+    </figure>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption>Direct taxes as a share of GDP, %</figcaption>
+        <div id="long-gdp" class="chart"></div>
+        <div id="long-gdp-tv"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption>Buoyancy: growth in direct taxes for each 1% of GDP growth</figcaption>
+        <div id="long-buoy" class="chart"></div>
+        <div id="long-buoy-tv"></div>
+      </figure>
+    </div>
+    <p class="note" id="long-note"></p>
+  </section>
+
+  <section class="panel" id="sec-sectors" aria-labelledby="sec-title">
+    <div class="panel-head">
+      <h2 id="sec-title">Where company profits are made</h2>
+      <p class="sub" id="sec-sub"></p>
+    </div>
+    <figure class="chart-fig">
+      <figcaption id="sec-cap"></figcaption>
+      <div class="legend" id="sec-legend"></div>
+      <div id="sec-rows" class="rows"></div>
+      <div id="sec-rows-tv"></div>
+    </figure>
+    <figure class="chart-fig" id="sec-detail-fig">
+      <figcaption id="sec-detail-cap"></figcaption>
+      <div class="table-scroll"><table class="grid" id="sec-detail"></table></div>
+      <p class="note" id="sec-detail-note"></p>
+    </figure>
+    <figure class="chart-fig">
+      <figcaption id="sec-etr-cap"></figcaption>
+      <div id="sec-etr" class="rows"></div>
+      <div id="sec-etr-tv"></div>
+    </figure>
+    <p class="note" id="sec-note"></p>
+  </section>
+
+  <section class="panel" id="sec-size" aria-labelledby="size-title">
+    <div class="panel-head">
+      <h2 id="size-title">Who makes the profits</h2>
+      <p class="sub">Companies grouped by the size of their profit before tax. A few hundred large companies earn most of the profits, and they pay lower effective rates than smaller ones.</p>
+    </div>
+    <dl class="tiles" id="size-tiles"></dl>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption>Share of all profits earned by companies with profits over ₹500 crore, %</figcaption>
+        <div id="size-share" class="chart"></div>
+        <div id="size-share-tv"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption>Effective tax rate, %</figcaption>
+        <div id="size-etr" class="chart"></div>
+        <div id="size-etr-tv"></div>
+      </figure>
+    </div>
+    <figure class="chart-fig">
+      <figcaption id="size-bands-cap"></figcaption>
+      <div id="size-bands" class="chart"></div>
+      <div id="size-bands-tv"></div>
+    </figure>
+    <p class="note" id="size-note"></p>
+  </section>
+
+  <section class="panel" id="sec-filers" aria-labelledby="filers-title">
+    <div class="panel-head">
+      <h2 id="filers-title">What India’s filers earn</h2>
+      <p class="sub" id="filers-sub"></p>
+    </div>
+    <dl class="tiles" id="filers-tiles"></dl>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption id="filers-bands-cap"></figcaption>
+        <div class="legend" id="filers-legend"></div>
+        <div id="filers-bands" class="rows"></div>
+        <div id="filers-bands-tv"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption id="filers-tax-cap"></figcaption>
+        <div class="legend" id="filers-tax-legend"></div>
+        <div id="filers-tax" class="rows"></div>
+        <div id="filers-tax-tv"></div>
+      </figure>
+    </div>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption id="filers-top-cap"></figcaption>
+        <div id="filers-top" class="chart"></div>
+        <div id="filers-top-tv"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption id="filers-mix-cap"></figcaption>
+        <div class="legend" id="filers-mix-legend"></div>
+        <div id="filers-mix" class="rows"></div>
+        <div id="filers-mix-tv"></div>
+      </figure>
+    </div>
+    <figure class="chart-fig">
+      <figcaption>Individuals who filed a return and individuals who paid tax, crore</figcaption>
+      <div id="filers-people" class="chart"></div>
+      <div id="filers-people-tv"></div>
+      <p class="note">Taxpayers are people who filed a return or had tax deducted at source against their PAN, counted by assessment year; filers are counted by the financial year in which they filed. The gap is people whose tax was deducted but who did not file.</p>
+    </figure>
+    <p class="note" id="filers-note"></p>
+  </section>
+
+  <section class="panel" id="sec-states" aria-labelledby="states-title">
+    <div class="panel-head">
+      <h2 id="states-title">Where direct taxes are collected</h2>
+      <p class="sub" id="states-sub"></p>
+    </div>
+    <figure class="chart-fig">
+      <figcaption id="states-cap"></figcaption>
+      <div class="legend" id="states-legend"></div>
+      <div id="states-rows" class="rows"></div>
+      <div id="states-rows-tv"></div>
+    </figure>
+    <p class="note" id="states-note"></p>
+  </section>
+
+  <section class="panel" id="sec-sources" aria-labelledby="src-title">
+    <div class="panel-head">
+      <h2 id="src-title">Sources and method</h2>
+      <p class="sub">Every number on this page comes from a file published by the Government of India. The tables were extracted from the original files and each was checked against its own printed totals. Where a printed table contradicts itself, the page uses the figure that agrees with the rest of the table and the difference is listed here.</p>
+    </div>
+    <div class="sources" id="sources"></div>
+    <h3 class="src-h">Errors in the published tables</h3>
+    <ul class="known" id="known"></ul>
+  </section>
+
+  <footer class="foot">
+    <p id="foot-made"></p>
+    <p>This page describes public statistics. It is not investment advice.</p>
+  </footer>
+</main>
+
+  <aside class="side side-right" aria-label="On this page">
+    <h2 id="map-title">On this page</h2>
+    <nav class="minimap" id="minimap" aria-labelledby="map-title"></nav>
+  </aside>
+</div>
+
+<div class="state" id="state" role="status">Loading tax data…</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

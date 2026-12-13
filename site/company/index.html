@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company grid</title>
+<meta name="description" content="Ten years of an Indian listed company, week by week, scored against the tests in The Art of Enduring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brand" href="./">Company grid</a>
+    <nav class="nav" aria-label="Apps"><a href="../">Market map</a><a href="../tax/">Tax map</a></nav>
+    <p class="asof" id="asof" aria-live="polite"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="finder" aria-labelledby="finder-label">
+    <label id="finder-label" for="q">Find an NSE-listed company</label>
+    <div class="combo">
+      <input id="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false"
+             aria-controls="q-list" autocomplete="off" spellcheck="false"
+             placeholder="Name or symbol, e.g. Titan or HDFCBANK">
+      <ul id="q-list" role="listbox" aria-label="Matching companies" hidden></ul>
+    </div>
+    <p class="quick" id="quick"></p>
+  </section>
+
+  <p class="status" id="status" role="status" hidden></p>
+
+  <article id="company" hidden>
+    <header class="co-head">
+      <div class="co-id">
+        <h1 id="co-name"></h1>
+        <p class="co-meta" id="co-meta"></p>
+      </div>
+      <dl class="co-stats" id="co-stats"></dl>
+    </header>
+
+    <section class="price" aria-labelledby="px-title">
+      <h2 id="px-title" class="visually-hidden">Share price</h2>
+      <div class="px-head">
+        <div class="px-quote" aria-live="polite">
+          <p class="px-now" id="px-now"></p>
+          <p class="px-chg" id="px-chg"></p>
+          <p class="px-when" id="px-when"></p>
+        </div>
+        <div class="px-ranges" role="tablist" aria-label="Chart range" id="px-ranges"></div>
+      </div>
+      <div class="px-chart" id="px-chart" tabindex="0" role="img" aria-describedby="px-help"></div>
+      <p class="hint" id="px-help">Move across the chart to read a date's price. Arrow keys work too.</p>
+    </section>
+
+    <section class="scorecard" aria-labelledby="sc-title">
+      <h2 id="sc-title">The book's screen, last ten fiscal years</h2>
+      <ul class="checks" id="checks"></ul>
+      <p class="sc-note" id="sc-note"></p>
+    </section>
+
+    <section class="grid-sec" aria-labelledby="grid-title">
+      <div class="grid-head">
+        <h2 id="grid-title">Ten years, cell by cell</h2>
+        <div class="seg" role="radiogroup" aria-label="Each column is a" id="view"></div>
+      </div>
+      <div class="legend" id="legend" aria-label="Colour key"></div>
+      <div class="grid" id="grid" tabindex="0" role="application"
+           aria-label="Grid of parameters by period. Use arrow keys to move between cells."
+           aria-describedby="grid-help"></div>
+      <p class="hint" id="grid-help">Hover a cell for its value. Click a cell, or use the arrow keys, to see every parameter for that period below.</p>
+      <section class="detail" id="detail" aria-live="polite"></section>
+    </section>
+  </article>
+
+  <section class="method" aria-labelledby="method-title">
+    <h2 id="method-title">How each row is scored</h2>
+    <p class="method-intro">The rows follow the quantitative screen in <cite>The Art of Enduring: How Great Companies Turn Crisis into Opportunity</cite>
+      by Saurabh Mukherjea and Salil Desai (Penguin, 2026), which picks companies from the BSE 500 that earned more than 15% on capital
+      in every year, grew faster than India, and grew revenue and earnings per share by at least 12%. Teal cells clear a hurdle and orange cells miss it.
+      The deeper the colour, the further the value is from the hurdle.</p>
+    <dl class="rows-doc" id="rows-doc"></dl>
+    <h3>Where the numbers come from</h3>
+    <ul class="sources">
+      <li><strong>Results:</strong> each company's own filings to NSE. XBRL files from March 2017 (and SEBI's Integrated Filing from 2025),
+        and NSE's tabulated results before that. Consolidated figures are used where filed, otherwise standalone. A growth rate never compares one basis with the other.</li>
+      <li><strong>Prices:</strong> NSE's daily bhavcopy, taken at the last trading day of each week, restated for splits and bonuses. Dividends are not included.</li>
+      <li><strong>India's growth:</strong> nominal GDP from the RBI Handbook of Statistics (to FY2023) and MOSPI's 2022-23-base series (FY2024 on).</li>
+    </ul>
+    <h3>Things to know</h3>
+    <ul class="sources">
+      <li>Weekly and monthly cells show the trailing-12-month figures for the quarter that contains them, so they change once a quarter. Price rows change every week.</li>
+      <li>Full balance sheets reach NSE's XBRL only from late 2022. Before that, return on capital is RoE, worked out from the net worth stated in annual results. Years where a filing omits it are hatched, and the scorecard names them.</li>
+      <li>Where NSE's list skipped a quarter, that quarter is rebuilt from the next quarter's year-to-date figures.</li>
+      <li>The grid is a screen, not a verdict: the book's companies were picked with judgement about governance, culture and moats that no number captures.</li>
+    </ul>
+  </section>
+</main>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

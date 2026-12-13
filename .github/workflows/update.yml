@@ -1,0 +1,48 @@
+name: Update market data
+
+# NSE publishes the day's files in the early evening, India time. The second run
+# picks up anything that was late. Each run downloads only the days not yet stored.
+on:
+  schedule:
+    - cron: "30 13 * * 1-5"   # 19:00 IST
+    - cron: "30 16 * * 1-5"   # 22:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests
+      - run: python -m pipeline.update
+      - name: Refresh company grids
+        # new weekly prices and any new result filings; never blocks the market map
+        run: python -m enduring.update
+        continue-on-error: true
+      - name: Build company grid pages
+        # the page data is generated from data/enduring (not committed: it changes daily),
+        # so rebuild it from the store even when the refresh above could not reach NSE
+        run: python -m enduring.update --build-only
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/store site/data data/enduring
+          git diff --cached --quiet || git commit -m "Market data update"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

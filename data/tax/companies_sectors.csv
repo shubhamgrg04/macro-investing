@@ -1,0 +1,500 @@
+fy,sno,sector,subsector,companies,pbt,tax,etr_pct,source,page
+2017-18,1,Agriculture & allied,Agricultural and animal Husbandry services,3656,1544.61,495.35,32.07,rb_annex7_2019-20,11
+2017-18,2,Agriculture & allied,Raising of poultry and production of eggs,521,1453.13,440.74,30.33,rb_annex7_2019-20,11
+2017-18,3,Agriculture & allied,Growing and manufacturing of tea,1384,985.69,268.02,27.19,rb_annex7_2019-20,11
+2017-18,4,Agriculture & allied,Others including non-classified,6528,2435.28,403.06,16.55,rb_annex7_2019-20,11
+2017-18,5,Fishing,Fish farming,238,57.79,21.75,37.64,rb_annex7_2019-20,11
+2017-18,6,Fishing,"Services related to marine and fresh water fisheries, fish hatcheries and fish farms",100,23.43,5.78,24.67,rb_annex7_2019-20,11
+2017-18,7,Fishing,Others,336,255.42,87.6,34.3,rb_annex7_2019-20,11
+2017-18,8,Mining & quarrying,Extraction of crude petroleum and natural gas,138,37312.35,7598.45,20.36,rb_annex7_2019-20,11
+2017-18,9,Mining & quarrying,Mining and agglomeration of hard coal,204,18889.68,7069.69,37.43,rb_annex7_2019-20,11
+2017-18,10,Mining & quarrying,"Mining of nonferrous metal ores, except uranium and thorium ores",49,21922.47,3432.71,15.66,rb_annex7_2019-20,11
+2017-18,11,Mining & quarrying,Mining of iron ores,200,8997.16,3161.2,35.14,rb_annex7_2019-20,11
+2017-18,12,Mining & quarrying,Others,3117,8372.53,2484.68,29.68,rb_annex7_2019-20,11
+2017-18,13,Manufacturing,Manufacture of refined petroleum products,319,116069.72,25080.3,21.61,rb_annex7_2019-20,11
+2017-18,14,Manufacturing,"Manufacture of pharmaceuticals, medicinal chemicals and botanical products",5440,53361.78,13529.33,25.35,rb_annex7_2019-20,11
+2017-18,15,Manufacturing,Manufacture of motor vehicles,266,33800.33,10295.05,30.46,rb_annex7_2019-20,11
+2017-18,16,Manufacturing,Manufacture of parts & accessories of motor vehicles & engines,3063,30292.52,9512.84,31.4,rb_annex7_2019-20,11
+2017-18,17,Manufacturing,Manufacture of steel products,3981,26714.47,7314.72,27.38,rb_annex7_2019-20,11
+2017-18,18,Manufacturing,Manufacture of other chemical products,3522,21417.81,6564.78,30.65,rb_annex7_2019-20,11
+2017-18,19,Manufacturing,Manufacture of tobacco products,337,18898.73,6216.28,32.89,rb_annex7_2019-20,11
+2017-18,20,Manufacturing,Manufacture of textiles (other than by handloom),8481,13526.36,3740.47,27.65,rb_annex7_2019-20,11
+2017-18,21,Manufacturing,Manufacture of electrical machinery and apparatus,1970,12330.21,3306.4,26.82,rb_annex7_2019-20,12
+2017-18,22,Manufacturing,"Manufacture of cement, lime and plaster",655,14747.34,3288.06,22.3,rb_annex7_2019-20,12
+2017-18,23,Manufacturing,Manufacture of other food products,3458,8002.33,2616.18,32.69,rb_annex7_2019-20,12
+2017-18,24,Manufacturing,"Manufacture of Radio, Television, communication equipment and apparatus",221,7718.99,2581.14,33.44,rb_annex7_2019-20,12
+2017-18,25,Manufacturing,Manufacture of soap and detergents,254,8752.34,2440.67,27.89,rb_annex7_2019-20,12
+2017-18,26,Manufacturing,Manufacture of fertilizers and nitrogen compounds,1030,7343.88,2043.36,27.82,rb_annex7_2019-20,12
+2017-18,27,Manufacturing,Manufacture of rubber products,1056,6900.27,2024.91,29.35,rb_annex7_2019-20,12
+2017-18,28,Manufacturing,"Manufacture of paints, varnishes and similar coatings",694,5691.93,1938.32,34.05,rb_annex7_2019-20,12
+2017-18,29,Manufacturing,Manufacture of plastic products,2777,4242.09,1258.51,29.67,rb_annex7_2019-20,12
+2017-18,30,Manufacturing,Manufacture of paper and paper products,2396,4283.11,1185.85,27.69,rb_annex7_2019-20,12
+2017-18,31,Manufacturing,Manufacture of engines and turbines,209,3748.14,1179.84,31.48,rb_annex7_2019-20,12
+2017-18,32,Manufacturing,Others including non-classified,90547,193120.2,58373.15,30.23,rb_annex7_2019-20,12
+2017-18,33,"Power, gas & water","Production, collection and distribution of electricity",4371,50649.3,10612.51,20.95,rb_annex7_2019-20,12
+2017-18,34,"Power, gas & water",Manufacture and distribution of gas,228,8905.34,2086.25,23.43,rb_annex7_2019-20,12
+2017-18,35,"Power, gas & water","Collection, purification and distribution of water",105,168.84,29.3,17.35,rb_annex7_2019-20,12
+2017-18,36,"Power, gas & water",Other essential commodity service n.e.c,2353,924.69,278.99,30.17,rb_annex7_2019-20,12
+2017-18,37,Construction,"Construction and maintenance of roads, rails, bridges, tunnels, ports, harbour, runways etc.",4252,20837.57,5619.28,26.97,rb_annex7_2019-20,12
+2017-18,38,Construction,Building of complete constructions or parts civil contractors,19143,11000.76,3528.89,32.08,rb_annex7_2019-20,12
+2017-18,39,Construction,Others including non-classified,47361,23437.69,8095.76,34.54,rb_annex7_2019-20,12
+2017-18,40,Real estate,Developing and subdividing real estate into lots,9376,4326.59,1371.32,31.7,rb_annex7_2019-20,12
+2017-18,41,Real estate,Operating of real estate of self owned buildings(residential and non residential),3511,5203.91,1259.74,24.21,rb_annex7_2019-20,12
+2017-18,42,Real estate,"Purchase, sale and letting of leased buildings(residential and non residential)",5639,2733.82,627.68,22.96,rb_annex7_2019-20,12
+2017-18,43,Real estate,Real estate activities on a fee or contract basis,5461,1000.29,323.77,32.37,rb_annex7_2019-20,12
+2017-18,44,Real estate,Other real estate/renting services n.e.c,35086,12121.35,3131.12,25.83,rb_annex7_2019-20,13
+2017-18,45,Machinery rental,Renting of Machinery,1676,493.22,170.08,34.48,rb_annex7_2019-20,13
+2017-18,46,Trade (wholesale & retail),Sale of motor parts and accessories wholesale and retail,1202,11724.79,3431.9,29.27,rb_annex7_2019-20,13
+2017-18,47,Trade (wholesale & retail),Wholesale of electronic parts & equipment,2671,3645.3,1238.71,33.98,rb_annex7_2019-20,13
+2017-18,48,Trade (wholesale & retail),"Retail sale of textiles, apparel, footwear, leather goods",5066,2925.88,1042.95,35.65,rb_annex7_2019-20,13
+2017-18,49,Trade (wholesale & retail),Wholesale and retail sale of motor vehicles,3103,2410.09,786.7,32.64,rb_annex7_2019-20,13
+2017-18,50,Trade (wholesale & retail),"Wholesale of other machinery, equipment and supplies",2212,1482.38,570.66,38.5,rb_annex7_2019-20,13
+2017-18,51,Trade (wholesale & retail),Others including non-classified,144377,54094.72,16812.18,31.08,rb_annex7_2019-20,13
+2017-18,52,Hotels & restaurants,"Restaurents Hotels, Restaurents & Hospitality & Hospitality Services Services",17327,6214.99,1722.73,27.72,rb_annex7_2019-20,13
+2017-18,53,Transport & logistics,Air transport,313,4784.69,970.52,20.28,rb_annex7_2019-20,13
+2017-18,54,Transport & logistics,Freight transport by road,3370,1774.93,604.6,34.06,rb_annex7_2019-20,13
+2017-18,55,Transport & logistics,Others including non-classified,14673,12913.64,4009.04,31.05,rb_annex7_2019-20,13
+2017-18,56,Telecom & posts,Post & Telecommunication Services,2012,18438.37,4679.28,25.38,rb_annex7_2019-20,13
+2017-18,57,Financial services,"Commercial banks, saving banks and discount houses",222,80775.34,32585.12,40.34,rb_annex7_2019-20,13
+2017-18,58,Financial services,Commercial loan activities,2089,31595.18,10284.25,32.55,rb_annex7_2019-20,13
+2017-18,59,Financial services,Housing finance activities,198,25151.93,6932.36,27.56,rb_annex7_2019-20,13
+2017-18,60,Financial services,Others including non-classified,46257,132758.42,44524.26,33.54,rb_annex7_2019-20,13
+2017-18,61,IT services,Software development,19005,122827.43,32794.78,26.7,rb_annex7_2019-20,13
+2017-18,62,IT services,Other IT enabled Services,18649,41674.62,13873.31,33.29,rb_annex7_2019-20,14
+2017-18,63,IT services,BPO Services,2524,5436.83,1716.59,31.57,rb_annex7_2019-20,14
+2017-18,64,IT services,Others,11843,3995.62,1505.49,37.68,rb_annex7_2019-20,14
+2017-18,65,Research & development,Research & Development,1160,806.3,332.4,41.23,rb_annex7_2019-20,14
+2017-18,66,Professional services,Engineering and technical consultancy,3501,4077.46,1566.41,38.42,rb_annex7_2019-20,14
+2017-18,67,Professional services,Business and management consultancy activities,5943,2054.02,691.07,33.64,rb_annex7_2019-20,14
+2017-18,68,Professional services,Advertising,2359,1561.15,525.76,33.68,rb_annex7_2019-20,14
+2017-18,69,Professional services,Architectural profession,921,289.87,101.44,34.99,rb_annex7_2019-20,14
+2017-18,70,Professional services,Others including non-classified,24648,4302.03,1292.57,30.05,rb_annex7_2019-20,14
+2017-18,71,Education,Coaching centres and tuitions,2243,605.74,173.25,28.6,rb_annex7_2019-20,14
+2017-18,72,Education,Primary education,485,226.37,66.71,29.47,rb_annex7_2019-20,14
+2017-18,73,Education,Others including non-classified,5597,1120.54,395.02,35.25,rb_annex7_2019-20,14
+2017-18,74,Healthcare,Speciality and super speciality hospitals,1740,2411.63,817.19,33.89,rb_annex7_2019-20,14
+2017-18,75,Healthcare,Diagnostic centres,1209,917.35,301.89,32.91,rb_annex7_2019-20,14
+2017-18,76,Healthcare,Other healthcare Services,3702,756.62,243.43,32.17,rb_annex7_2019-20,14
+2017-18,77,Healthcare,General hospitals,1796,637.1,192.14,30.16,rb_annex7_2019-20,14
+2017-18,78,Healthcare,Others,4856,1020.68,324.73,31.82,rb_annex7_2019-20,14
+2017-18,79,Social & community work,Social & Community Work,1742,74.65,22.37,29.97,rb_annex7_2019-20,14
+2017-18,80,Media & entertainment,Television channels broadcast,498,7454.32,2201.12,29.53,rb_annex7_2019-20,14
+2017-18,81,Media & entertainment,Motion picture production,1156,1157.46,366.6,31.67,rb_annex7_2019-20,14
+2017-18,82,Media & entertainment,Others including non-classified,3825,1893.22,701.6,37.06,rb_annex7_2019-20,14
+2017-18,83,Other services,Other Services,191410,87202.4,30244.89,34.68,rb_annex7_2019-20,14
+2017-18,84,Extra-territorial bodies,"IMF, World Bank, European Commission",74,14.86,4.28,28.8,rb_annex7_2019-20,14
+2018-19,1,Agriculture & allied,Agricultural and animal Husbandry services,4209,1429.4,326,22.81,rb_annex7_2021-22,12
+2018-19,2,Agriculture & allied,Raising of poultry and production of eggs,618,1136.08,353.47,31.11,rb_annex7_2021-22,12
+2018-19,3,Agriculture & allied,Growing and manufacturing of tea,1177,756.02,187.81,24.84,rb_annex7_2021-22,12
+2018-19,4,Agriculture & allied,Others including non-classified,7488,3423.94,451.37,13.18,rb_annex7_2021-22,12
+2018-19,5,Fishing,Fish farming,256,56.06,17.29,30.84,rb_annex7_2021-22,12
+2018-19,6,Fishing,"Services related to marine and fresh water fisheries, fish hatcheries and fish farms",90,18.3,5.19,28.36,rb_annex7_2021-22,12
+2018-19,7,Fishing,Others,372,230.28,72.73,31.58,rb_annex7_2021-22,12
+2018-19,8,Mining & quarrying,Extraction of crude petroleum and natural gas,136,52349.19,13041.94,24.91,rb_annex7_2021-22,12
+2018-19,9,Mining & quarrying,Mining and agglomeration of hard coal,181,39566.97,9457.34,23.9,rb_annex7_2021-22,12
+2018-19,10,Mining & quarrying,"Mining of nonferrous metal ores, except uranium and thorium ores",50,15769.74,2361.59,14.98,rb_annex7_2021-22,12
+2018-19,11,Mining & quarrying,Mining of iron ores,202,7052.86,2057,29.17,rb_annex7_2021-22,12
+2018-19,12,Mining & quarrying,Others,3460,9082.34,2677.14,29.48,rb_annex7_2021-22,12
+2018-19,13,Manufacturing,Manufacture of refined petroleum products,323,100800.41,21392.4,21.22,rb_annex7_2021-22,12
+2018-19,14,Manufacturing,"Manufacture of pharmaceuticals, medicinal chemicals and botanical products",5723,61488.54,16261.34,26.45,rb_annex7_2021-22,12
+2018-19,15,Manufacturing,Manufacture of motor vehicles,319,39620.55,11878.56,29.98,rb_annex7_2021-22,12
+2018-19,16,Manufacturing,Manufacture of parts & accessories of motor vehicles & engines,3160,33299.92,9881.34,29.67,rb_annex7_2021-22,12
+2018-19,17,Manufacturing,Manufacture of steel products,3984,52702.41,11368.61,21.57,rb_annex7_2021-22,12
+2018-19,18,Manufacturing,Manufacture of other chemical products,3682,26935.02,7909.12,29.36,rb_annex7_2021-22,12
+2018-19,19,Manufacturing,Manufacture of tobacco products,355,20261.03,6150.59,30.36,rb_annex7_2021-22,12
+2018-19,20,Manufacturing,Manufacture of textiles (other than by handloom),8668,24357.94,4302.71,17.66,rb_annex7_2021-22,12
+2018-19,21,Manufacturing,Manufacture of electrical machinery and apparatus,2124,14183,3815.79,26.9,rb_annex7_2021-22,12
+2018-19,22,Manufacturing,"Manufacture of cement, lime and plaster",672,14475.36,3508.73,24.24,rb_annex7_2021-22,12
+2018-19,23,Manufacturing,Manufacture of other food products,3691,17590.44,5967.85,33.93,rb_annex7_2021-22,12
+2018-19,24,Manufacturing,"Manufacture of Radio, Television, communication equipment and apparatus",242,4755.54,1724.4,36.26,rb_annex7_2021-22,12
+2018-19,25,Manufacturing,Manufacture of soap and detergents,282,1822.06,485.01,26.62,rb_annex7_2021-22,12
+2018-19,26,Manufacturing,Manufacture of fertilizers and nitrogen compounds,1013,7471.76,1968.09,26.34,rb_annex7_2021-22,12
+2018-19,27,Manufacturing,Manufacture of rubber products,1119,7842.83,2084.71,26.58,rb_annex7_2021-22,12
+2018-19,28,Manufacturing,"Manufacture of paints, varnishes and similar coatings",717,6025.62,1790.89,29.72,rb_annex7_2021-22,13
+2018-19,29,Manufacturing,Manufacture of plastic products,2970,4952.88,1321.42,26.68,rb_annex7_2021-22,13
+2018-19,30,Manufacturing,Manufacture of paper and paper products,2504,6217.64,1650.94,26.55,rb_annex7_2021-22,13
+2018-19,31,Manufacturing,Manufacture of engines and turbines,215,4799.3,1531.01,31.9,rb_annex7_2021-22,13
+2018-19,32,Manufacturing,Others including non-classified,91928,229916.72,69955.67,30.43,rb_annex7_2021-22,13
+2018-19,33,"Power, gas & water","Production, collection and distribution of electricity",4747,54681.34,10450.9,19.11,rb_annex7_2021-22,13
+2018-19,34,"Power, gas & water",Manufacture and distribution of gas,261,10928.99,3002.85,27.48,rb_annex7_2021-22,13
+2018-19,35,"Power, gas & water","Collection, purification and distribution of water",130,48.94,15.35,31.36,rb_annex7_2021-22,13
+2018-19,36,"Power, gas & water",Other essential commodity service n.e.c,2194,718.51,134.23,18.68,rb_annex7_2021-22,13
+2018-19,37,Construction,"Construction and maintenance of roads, rails, bridges, tunnels, ports, harbour, runways etc.",4737,25572.12,6880.6,26.91,rb_annex7_2021-22,13
+2018-19,38,Construction,Building of complete constructions or parts civil contractors,18650,12651.83,3818.14,30.18,rb_annex7_2021-22,13
+2018-19,39,Construction,Others including non-classified,47610,26281.49,7328.61,27.89,rb_annex7_2021-22,13
+2018-19,40,Real estate,Developing and subdividing real estate into lots,9303,5634.29,1578.9,28.02,rb_annex7_2021-22,13
+2018-19,41,Real estate,Operating of real estate of self-owned buildings(residential and non- residential),3384,5015.74,1218.76,24.3,rb_annex7_2021-22,13
+2018-19,42,Real estate,"Purchase, sale and letting of leased buildings(residential and non- residential)",5858,3447.57,580.84,16.85,rb_annex7_2021-22,13
+2018-19,43,Real estate,Real estate activities on a fee or contract basis,5967,1530.61,424.6,27.74,rb_annex7_2021-22,13
+2018-19,44,Real estate,Other real estate/renting services n.e.c,36578,14413.54,3045.77,21.13,rb_annex7_2021-22,13
+2018-19,45,Machinery rental,Renting of Machinery,1954,1032.97,297.95,28.84,rb_annex7_2021-22,13
+2018-19,46,Trade (wholesale & retail),Sale of motor parts and accessories wholesale and retail,1304,11333.49,3288.64,29.02,rb_annex7_2021-22,13
+2018-19,47,Trade (wholesale & retail),Wholesale of electronic parts & equipment,3050,3023.04,1019.11,33.71,rb_annex7_2021-22,13
+2018-19,48,Trade (wholesale & retail),"Retail sale of textiles, apparel, footwear, leather goods",5415,3750.22,1192.71,31.8,rb_annex7_2021-22,13
+2018-19,49,Trade (wholesale & retail),Wholesale and retail sale of motor vehicles,3322,2731.2,806.66,29.54,rb_annex7_2021-22,13
+2018-19,50,Trade (wholesale & retail),"Wholesale of other machinery, equipment and supplies",2504,2100.69,669.82,31.89,rb_annex7_2021-22,13
+2018-19,51,Trade (wholesale & retail),Others including non-classified,149855,65381.55,19344.11,29.59,rb_annex7_2021-22,13
+2018-19,52,Hotels & restaurants,"Hotels, Restaurants & Hospitality Services",18730,7541.06,1997.65,26.49,rb_annex7_2021-22,13
+2018-19,53,Transport & logistics,Air transport,362,1095.42,198.47,18.12,rb_annex7_2021-22,13
+2018-19,54,Transport & logistics,Freight transport by road,3670,3003.22,886.33,29.51,rb_annex7_2021-22,13
+2018-19,55,Transport & logistics,Others including non-classified,16055,15626.71,4545.09,29.09,rb_annex7_2021-22,13
+2018-19,56,Telecom & posts,Post & Telecommunication Services,2308,23737.74,6182.23,26.04,rb_annex7_2021-22,13
+2018-19,57,Financial services,"Commercial banks, saving banks and discount houses",257,95611.71,38645.06,40.42,rb_annex7_2021-22,14
+2018-19,58,Financial services,Commercial loan activities,2230,36127.77,9697.82,26.84,rb_annex7_2021-22,14
+2018-19,59,Financial services,Housing finance activities,195,26140.78,7317.74,27.99,rb_annex7_2021-22,14
+2018-19,60,Financial services,Others including non-classified,46166,193081.37,50669.76,26.24,rb_annex7_2021-22,14
+2018-19,61,IT services,Software development,21519,142927.94,37831.12,26.47,rb_annex7_2021-22,14
+2018-19,62,IT services,Other IT enabled services,20822,47711.08,15197.15,31.85,rb_annex7_2021-22,14
+2018-19,63,IT services,BPO services,2429,5953.79,2004.48,33.67,rb_annex7_2021-22,14
+2018-19,64,IT services,Others,13804,4948.79,1663.55,33.62,rb_annex7_2021-22,14
+2018-19,65,Research & development,Research & Development,1548,1128.78,356.78,31.61,rb_annex7_2021-22,14
+2018-19,66,Professional services,Engineering and technical consultancy,4091,5008.28,1771.1,35.36,rb_annex7_2021-22,14
+2018-19,67,Professional services,Business and management consultancy activities,6633,2720.09,817.9,30.07,rb_annex7_2021-22,14
+2018-19,68,Professional services,Advertising,2474,1698.53,533.48,31.41,rb_annex7_2021-22,14
+2018-19,69,Professional services,Architectural profession,996,219.53,65.14,29.67,rb_annex7_2021-22,14
+2018-19,70,Professional services,Others including non-classified,24476,4348.48,1344.28,30.91,rb_annex7_2021-22,14
+2018-19,71,Education,Coaching centers and tuitions,2625,809.37,234.58,28.98,rb_annex7_2021-22,14
+2018-19,72,Education,Primary education,567,242.43,64.95,26.79,rb_annex7_2021-22,14
+2018-19,73,Education,Others including non-classified,7008,1549.57,524.32,33.84,rb_annex7_2021-22,14
+2018-19,74,Healthcare,Specialty and super specialty hospitals,1880,3110,917.92,29.52,rb_annex7_2021-22,14
+2018-19,75,Healthcare,Diagnostic centers,1387,1279.96,404.88,31.63,rb_annex7_2021-22,14
+2018-19,76,Healthcare,Other healthcare Services,2653,2009.54,549.5,27.34,rb_annex7_2021-22,14
+2018-19,77,Healthcare,General hospitals,2043,786.31,222.71,28.32,rb_annex7_2021-22,14
+2018-19,78,Healthcare,Others,7323,1733,483.59,27.9,rb_annex7_2021-22,14
+2018-19,79,Social & community work,Social & Community Work,2178,131.66,32.3,24.53,rb_annex7_2021-22,14
+2018-19,80,Media & entertainment,Television channels broadcast,473,6619.56,2288.47,34.57,rb_annex7_2021-22,14
+2018-19,81,Media & entertainment,Motion picture production,1288,1212.8,353.38,29.14,rb_annex7_2021-22,14
+2018-19,82,Media & entertainment,Others including non-classified,4454,2913.93,1014.05,34.8,rb_annex7_2021-22,14
+2018-19,83,Other services,Other Services,203824,96980.34,30426.08,31.37,rb_annex7_2021-22,14
+2018-19,84,Extra-territorial bodies,"IMF, World Bank, European Commission",68,17.57,4.91,27.95,rb_annex7_2021-22,14
+2019-20,1,Agriculture & allied,Agricultural and animal Husbandry services,4922,1153.59,233.48,20.24,rb_annex7_2022-23,12
+2019-20,2,Agriculture & allied,Raising of poultry and production of eggs,631,496.35,124.78,25.14,rb_annex7_2022-23,12
+2019-20,3,Agriculture & allied,Growing and manufacturing of tea,1110,877.61,188.79,21.51,rb_annex7_2022-23,12
+2019-20,4,Agriculture & allied,Others including non-classified,8359,2835.8,362.3,12.78,rb_annex7_2022-23,12
+2019-20,5,Fishing,Fish farming,283,54.14,13.49,24.92,rb_annex7_2022-23,12
+2019-20,6,Fishing,"Services related to marine and fresh water fisheries, fish hatcheries and fish farms",93,23.78,5.82,24.47,rb_annex7_2022-23,12
+2019-20,7,Fishing,Others,388,192.2,48.3,25.13,rb_annex7_2022-23,12
+2019-20,8,Mining & quarrying,Extraction of crude petroleum and natural gas,136,23923.12,10163.04,42.48,rb_annex7_2022-23,12
+2019-20,9,Mining & quarrying,Mining and agglomeration of hard coal,163,37955.08,6755.72,17.8,rb_annex7_2022-23,12
+2019-20,10,Mining & quarrying,"Mining of nonferrous metal ores, except uranium and thorium ores",49,8668.44,2107.77,24.32,rb_annex7_2022-23,12
+2019-20,11,Mining & quarrying,Mining of iron ores,220,7017.83,1731.27,24.67,rb_annex7_2022-23,12
+2019-20,12,Mining & quarrying,Others,3639,6490.98,1849.28,28.49,rb_annex7_2022-23,12
+2019-20,13,Manufacturing,Manufacture of refined petroleum products,337,47115.12,7540.81,16.01,rb_annex7_2022-23,12
+2019-20,14,Manufacturing,"Manufacture of pharmaceuticals, medicinal chemicals and botanical products",6042,69524.51,13492.73,19.41,rb_annex7_2022-23,12
+2019-20,15,Manufacturing,Manufacture of motor vehicles,389,32754.08,8478.18,25.88,rb_annex7_2022-23,12
+2019-20,16,Manufacturing,Manufacture of parts & accessories of motor vehicles & engines,3203,24410.24,5918.9,24.25,rb_annex7_2022-23,12
+2019-20,17,Manufacturing,Manufacture of steel products,3975,47563.7,5645.5,11.87,rb_annex7_2022-23,12
+2019-20,18,Manufacturing,Manufacture of other chemical products,3902,28931.38,7084.95,24.49,rb_annex7_2022-23,12
+2019-20,19,Manufacturing,Manufacture of tobacco products,337,21355.79,7084.95,33.18,rb_annex7_2022-23,12
+2019-20,20,Manufacturing,Manufacture of textiles (other than by handloom),8732,16294.99,3552.69,21.8,rb_annex7_2022-23,12
+2019-20,21,Manufacturing,Manufacture of electrical machinery and apparatus,2260,12404.04,2035.61,16.41,rb_annex7_2022-23,12
+2019-20,22,Manufacturing,"Manufacture of cement, lime and plaster",680,19439.07,3941.5,20.28,rb_annex7_2022-23,12
+2019-20,23,Manufacturing,Manufacture of other food products,3908,17924.58,4443.11,24.79,rb_annex7_2022-23,12
+2019-20,24,Manufacturing,"Manufacture of Radio, Television communication equipment and, apparatus",267,5444.55,1623.13,29.81,rb_annex7_2022-23,12
+2019-20,25,Manufacturing,Manufacture of soap and detergents,298,1585.03,392.74,24.78,rb_annex7_2022-23,12
+2019-20,26,Manufacturing,Manufacture of fertilizers and nitrogen compounds,1034,7874.98,1353.13,17.18,rb_annex7_2022-23,13
+2019-20,27,Manufacturing,Manufacture of rubber products,1116,6489.91,1609.52,24.8,rb_annex7_2022-23,13
+2019-20,28,Manufacturing,"Manufacture of paints, varnishes and similar coatings",730,6587.98,1659.47,25.19,rb_annex7_2022-23,13
+2019-20,29,Manufacturing,Manufacture of plastic products,3126,5546.69,1391.45,25.09,rb_annex7_2022-23,13
+2019-20,30,Manufacturing,Manufacture of paper and paper products,2581,5788.62,1399.36,24.17,rb_annex7_2022-23,13
+2019-20,31,Manufacturing,Manufacture of engines and turbines,214,2990.3,766.04,25.62,rb_annex7_2022-23,13
+2019-20,32,Manufacturing,Others including non-classified,93778,216800.9,51889.9,23.93,rb_annex7_2022-23,13
+2019-20,33,"Power, gas & water","Production, collection and distribution of electricity",5021,76496.05,11269.56,14.73,rb_annex7_2022-23,13
+2019-20,34,"Power, gas & water",Manufacture and distribution of gas,273,11646.41,2521.7,21.65,rb_annex7_2022-23,13
+2019-20,35,"Power, gas & water","Collection, purification and distribution of water",149,107.53,24.79,23.05,rb_annex7_2022-23,13
+2019-20,36,"Power, gas & water",Other essential commodity service n.e.c,2183,944.78,107.99,11.43,rb_annex7_2022-23,13
+2019-20,37,Construction,"Construction and maintenance of roads, rails, bridges, tunnels, ports, harbour, runways etc.",5041,28898.36,6035.83,20.89,rb_annex7_2022-23,13
+2019-20,38,Construction,Building of complete constructions or parts civil contractors,18525,13938.12,3161.09,22.68,rb_annex7_2022-23,13
+2019-20,39,Construction,Others including non-classified,48138,30755.7,7194.1,23.39,rb_annex7_2022-23,13
+2019-20,40,Real estate,Developing and subdividing real estate into lots,9239,5401.4,1155.61,21.39,rb_annex7_2022-23,13
+2019-20,41,Real estate,Operating of real estate of self- owned buildings(residential and non-residential),3444,5579.4,1104.71,19.8,rb_annex7_2022-23,13
+2019-20,42,Real estate,"Purchase, sale and letting of leased buildings(residential and non-residential)",6001,8661.29,730.93,8.44,rb_annex7_2022-23,13
+2019-20,43,Real estate,Real estate activities on a fee or contract basis,6117,1597.91,388.27,24.3,rb_annex7_2022-23,13
+2019-20,44,Real estate,Other real estate/renting Services n.e.c,36608,17313.97,2587.91,14.95,rb_annex7_2022-23,13
+2019-20,45,Machinery rental,Renting of Machinery,2116,815.24,171.58,21.05,rb_annex7_2022-23,13
+2019-20,46,Trade (wholesale & retail),Sale of motor parts and accessories wholesale and retail,1354,911.46,242.01,26.55,rb_annex7_2022-23,13
+2019-20,47,Trade (wholesale & retail),Wholesale of electronic parts & equipment,3216,4594.08,1172.52,25.52,rb_annex7_2022-23,13
+2019-20,48,Trade (wholesale & retail),"Retail sale of textiles, apparel, footwear, leather goods",5174,3439.99,962.38,27.98,rb_annex7_2022-23,13
+2019-20,49,Trade (wholesale & retail),Wholesale and retail sale of motor vehicles,3417,2398.85,543.83,22.67,rb_annex7_2022-23,13
+2019-20,50,Trade (wholesale & retail),"Wholesale of other machinery, equipment and supplies",2717,2014.49,551.41,27.37,rb_annex7_2022-23,13
+2019-20,51,Trade (wholesale & retail),Others including non-classified,154773,74116.6,16342.4,22.05,rb_annex7_2022-23,13
+2019-20,52,Hotels & restaurants,"Hotels, Restaurants & Hospitality Services",19313,6889.71,1526.97,22.16,rb_annex7_2022-23,13
+2019-20,53,Transport & logistics,Air transport,389,1326.73,74.26,5.6,rb_annex7_2022-23,14
+2019-20,54,Transport & logistics,Freight transport by road,3874,2774.45,679.38,24.49,rb_annex7_2022-23,14
+2019-20,55,Transport & logistics,Others including non-classified,16697,16529.5,3995.2,24.17,rb_annex7_2022-23,14
+2019-20,56,Telecom & posts,Post & Telecommunication Services,2534,32564.77,5062.3,15.55,rb_annex7_2022-23,14
+2019-20,57,Financial services,"Commercial banks, saving banks and discount houses",320,136232.15,37320.4,27.39,rb_annex7_2022-23,14
+2019-20,58,Financial services,Commercial loan activities,2295,30489.37,7301.47,23.95,rb_annex7_2022-23,14
+2019-20,59,Financial services,Housing finance activities,187,31469.51,4800.46,15.25,rb_annex7_2022-23,14
+2019-20,60,Financial services,Others including non-classified,46992,196055.79,40823.93,20.82,rb_annex7_2022-23,14
+2019-20,61,IT services,Software development,22890,155199.93,35978.6,23.18,rb_annex7_2022-23,14
+2019-20,62,IT services,Other IT enabled Services,22572,50717.52,12970.24,25.57,rb_annex7_2022-23,14
+2019-20,63,IT services,BPO Services,2361,6434.07,1763.35,27.41,rb_annex7_2022-23,14
+2019-20,64,IT services,Others,15235,9711.94,2459.01,25.32,rb_annex7_2022-23,14
+2019-20,65,Research & development,Research & Development,1730,1349.69,310.37,23,rb_annex7_2022-23,14
+2019-20,66,Professional services,Engineering and technical consultancy,4219,6203.28,1831.98,29.53,rb_annex7_2022-23,14
+2019-20,67,Professional services,Business and management consultancy activities,6863,4360.78,1083.15,24.84,rb_annex7_2022-23,14
+2019-20,68,Professional services,Advertising,2423,1640.5,384.6,23.44,rb_annex7_2022-23,14
+2019-20,69,Professional services,Architectural profession,1009,261.91,70.57,26.94,rb_annex7_2022-23,14
+2019-20,70,Professional services,Others including non-classified,22943,4312,1138.79,26.41,rb_annex7_2022-23,14
+2019-20,71,Education,Coaching centers and tuitions,2857,808.07,200.26,24.78,rb_annex7_2022-23,14
+2019-20,72,Education,Primary education,616,261.08,59.95,22.96,rb_annex7_2022-23,14
+2019-20,73,Education,Others including non-classified,8055,1659.95,443.03,26.69,rb_annex7_2022-23,14
+2019-20,74,Healthcare,Specialty and super specialty hospitals,1966,4158.73,1032.9,24.84,rb_annex7_2022-23,14
+2019-20,75,Healthcare,Diagnostic centers,1468,1239.66,325.3,26.24,rb_annex7_2022-23,14
+2019-20,76,Healthcare,Other healthcare services,3068,991.5,282.32,28.47,rb_annex7_2022-23,14
+2019-20,77,Healthcare,General hospitals,2160,1595.43,368.58,23.1,rb_annex7_2022-23,14
+2019-20,78,Healthcare,Others,8112,2103.72,548.68,26.08,rb_annex7_2022-23,14
+2019-20,79,Social & community work,Social & Community Work,2756,114.34,27.38,23.95,rb_annex7_2022-23,14
+2019-20,80,Media & entertainment,Television channels broadcast,484,5616.93,1718.13,30.59,rb_annex7_2022-23,14
+2019-20,81,Media & entertainment,Motion picture production,1363,1876.19,239.8,12.78,rb_annex7_2022-23,14
+2019-20,82,Media & entertainment,Others including non-classified,4737,3127.54,792.16,25.33,rb_annex7_2022-23,14
+2019-20,83,Other services,Other Services,214547,88655.28,25336.26,28.58,rb_annex7_2022-23,14
+2019-20,84,Extra-territorial bodies,"IMF, World Bank, European Commission",51,2.84,0.79,27.82,rb_annex7_2022-23,14
+2021-22,1,Agriculture & allied,Agricultural and animal husbandry services,7711,1254.27,386.61,30.82,rb_annex7_2024-25,12
+2021-22,2,Agriculture & allied,Raising of poultry and production of eggs,750,1411.05,354.51,25.12,rb_annex7_2024-25,12
+2021-22,3,Agriculture & allied,Growing and manufacturing of tea,1167,1454.32,226.43,15.57,rb_annex7_2024-25,12
+2021-22,4,Agriculture & allied,Others including non- classified,13593,4069.58,699.06,17.18,rb_annex7_2024-25,12
+2021-22,5,Fishing,"Services related to marine and fresh water fisheries, fish hatcheries and fish farms",96,28.49,6.38,22.39,rb_annex7_2024-25,12
+2021-22,6,Fishing,Others,744,538.97,86.88,16.12,rb_annex7_2024-25,12
+2021-22,7,Mining & quarrying,Extraction of crude petroleum and natural gas,157,58512.64,13338.33,22.8,rb_annex7_2024-25,12
+2021-22,8,Mining & quarrying,Mining and agglomeration of hard coal,128,36123.92,6374.15,17.65,rb_annex7_2024-25,12
+2021-22,9,Mining & quarrying,"Mining of nonferrous metal ores, except uranium and thorium ores",50,34654.76,7516.65,21.69,rb_annex7_2024-25,12
+2021-22,10,Mining & quarrying,Mining of iron ores,226,12375.51,3211.47,25.95,rb_annex7_2024-25,12
+2021-22,11,Mining & quarrying,Others,4081,8226.43,2429.64,29.53,rb_annex7_2024-25,12
+2021-22,12,Manufacturing,Manufacture of refined petroleum products,387,119357.42,25246.12,21.15,rb_annex7_2024-25,12
+2021-22,13,Manufacturing,"Manufacture of pharmaceuticals, medicinal chemicals and botanical products",7260,115068.76,27939.89,24.28,rb_annex7_2024-25,12
+2021-22,14,Manufacturing,Manufacture of motor vehicles,600,35454.08,9368.91,26.43,rb_annex7_2024-25,12
+2021-22,15,Manufacturing,Manufacture of parts & accessories of motor vehicles & engines,3313,42849.53,10044.36,23.44,rb_annex7_2024-25,12
+2021-22,16,Manufacturing,Manufacture of steel products,4128,153999.71,27885.63,18.11,rb_annex7_2024-25,12
+2021-22,17,Manufacturing,Manufacture of other chemical products,4657,49505.73,12337.84,24.92,rb_annex7_2024-25,12
+2021-22,18,Manufacturing,Manufacture of tobacco products,351,22297.71,5251.3,23.55,rb_annex7_2024-25,12
+2021-22,19,Manufacturing,Manufacture of textiles (other than by handloom),9548,38706.71,8786.49,22.7,rb_annex7_2024-25,12
+2021-22,20,Manufacturing,Manufacture of electrical machinery and apparatus,2675,5270.86,1100.73,20.88,rb_annex7_2024-25,12
+2021-22,21,Manufacturing,"Manufacture of cement, lime and plaster",707,28377.62,6807.24,23.99,rb_annex7_2024-25,12
+2021-22,22,Manufacturing,Manufacture of other food products,4871,10799.91,2615.72,24.22,rb_annex7_2024-25,13
+2021-22,23,Manufacturing,"Manufacture of Radio, Television, communication equipment and apparatus",308,8416.26,2223.62,26.42,rb_annex7_2024-25,13
+2021-22,24,Manufacturing,Manufacture of soap and detergents,370,4349.32,1129.44,25.97,rb_annex7_2024-25,13
+2021-22,25,Manufacturing,Manufacture of fertilizers and nitrogen compounds,1168,15982,3420.19,21.4,rb_annex7_2024-25,13
+2021-22,26,Manufacturing,Manufacture of rubber products,1180,8125.87,1999.81,24.61,rb_annex7_2024-25,13
+2021-22,27,Manufacturing,"Manufacture of paints, varnishes and similar coatings",801,7690.43,2033.57,26.44,rb_annex7_2024-25,13
+2021-22,28,Manufacturing,Manufacture of plastic products,3684,10279.37,2488.03,24.2,rb_annex7_2024-25,13
+2021-22,29,Manufacturing,Manufacture of paper and paper products,2828,7087.19,1432.38,20.21,rb_annex7_2024-25,13
+2021-22,30,Manufacturing,Manufacture of engines and turbines,218,5279.52,1492.93,28.28,rb_annex7_2024-25,13
+2021-22,31,Manufacturing,Others,102171,362232.22,84327.64,23.28,rb_annex7_2024-25,13
+2021-22,32,"Power, gas & water",Manufacture and distribution of gas,389,18494.61,4335.36,23.44,rb_annex7_2024-25,13
+2021-22,33,"Power, gas & water",Other essential commodity service n.e.c,1777,3315.07,442.73,13.36,rb_annex7_2024-25,13
+2021-22,34,Construction,"Construction and maintenance of roads, rails, bridges, tunnels, ports, harbour, runways etc.",5807,49555.19,10987.3,22.17,rb_annex7_2024-25,13
+2021-22,35,Construction,Building of complete constructions or parts civil contractors,19028,16644.13,3285.32,19.74,rb_annex7_2024-25,13
+2021-22,36,Real estate,Developing and sub- dividing real estate into lots,9484,17699.48,1734.44,9.8,rb_annex7_2024-25,13
+2021-22,37,Real estate,Operating of real estate of self-owned buildings(residential and nonresidential),3787,6479.4,1278.28,19.73,rb_annex7_2024-25,13
+2021-22,38,Real estate,"Purchase, sale and letting of leased buildings(residential and nonresidential)",6203,5995.42,1228.61,20.49,rb_annex7_2024-25,13
+2021-22,39,Real estate,Real estate activities on a fee or contract basis,6253,1855.08,406.53,21.91,rb_annex7_2024-25,13
+2021-22,40,Trade (wholesale & retail),Wholesale of electronic parts & equipment,3815,6239.41,1651.03,26.46,rb_annex7_2024-25,13
+2021-22,41,Trade (wholesale & retail),Wholesale and retail sale of motor vehicles,4028,5940.73,1206.9,20.32,rb_annex7_2024-25,13
+2021-22,42,Trade (wholesale & retail),"Wholesale of other machinery, equipment and supplies",3100,3398.97,900.05,26.48,rb_annex7_2024-25,14
+2021-22,43,Trade (wholesale & retail),Others,179716,146041.6,34137.87,23.38,rb_annex7_2024-25,14
+2021-22,44,Transport & logistics,TRANSPORT AND LOGISTICS SERVICES- Freight transport by road,4330,4887.71,1179.79,24.14,rb_annex7_2024-25,14
+2021-22,45,Financial services,"Commercial banks, saving banks and discount houses",376,158827.13,42297.64,26.63,rb_annex7_2024-25,14
+2021-22,46,Financial services,Commercial loan activities,2283,25579.52,5862.62,22.92,rb_annex7_2024-25,14
+2021-22,47,Financial services,Others including non- classified 2,49249,418220.58,114360.3,27.34,rb_annex7_2024-25,14
+2021-22,48,IT services,Software development,26318,214645.88,50603.5,23.58,rb_annex7_2024-25,14
+2021-22,49,IT services,Other IT enabled SERVICES,25837,68502.31,15117.34,22.07,rb_annex7_2024-25,14
+2021-22,50,IT services,BPO SERVICES,2207,11516.14,2961.98,25.72,rb_annex7_2024-25,14
+2021-22,51,IT services,Others,19165,12568.08,3674.43,29.24,rb_annex7_2024-25,14
+2021-22,52,Research & development,Research & DEVELOPMENT activities n.e.c.,1930,2474.87,572.14,23.12,rb_annex7_2024-25,14
+2021-22,53,Professional services,Engineering and technical consultancy,4983,4913.91,1493.14,30.39,rb_annex7_2024-25,14
+2021-22,54,Professional services,Business and management consultancy activities,7971,8057.42,1715.19,21.29,rb_annex7_2024-25,14
+2021-22,55,Professional services,Advertising,2472,1869.9,448.9,24.01,rb_annex7_2024-25,14
+2021-22,56,Professional services,Architectural profession,1135,218.38,58.31,26.7,rb_annex7_2024-25,14
+2021-22,57,Professional services,Others,23092,7298.88,1889.32,25.89,rb_annex7_2024-25,14
+2021-22,58,Education,Primary education,734,153.1,43.94,28.7,rb_annex7_2024-25,14
+2021-22,59,Healthcare,Speciality and super speciality hospitals,2334,9457.47,2151.14,22.75,rb_annex7_2024-25,14
+2021-22,60,Healthcare,Diagnostic centres,1919,2965.21,688.03,23.2,rb_annex7_2024-25,14
+2021-22,61,Healthcare,General hospitals,2883,2584.79,609.06,23.56,rb_annex7_2024-25,14
+2021-22,62,Healthcare,Others,14686,5644.55,1446.81,25.63,rb_annex7_2024-25,14
+2021-22,63,Media & entertainment,Television channels broadcast,488,10690.54,2907.82,27.2,rb_annex7_2024-25,14
+2021-22,64,Media & entertainment,Others including non- classified,6620,5772.48,1170.02,20.27,rb_annex7_2024-25,14
+2021-22,65,Hotels & restaurants,Hotels Star rated,20775,7020.81,1297.01,18.47,rb_annex7_2024-25,14
+2021-22,66,Transport & logistics,Travel agencies and tour operators,18521,28383.87,6177.14,21.76,rb_annex7_2024-25,14
+2021-22,67,Telecom & posts,Post and courier activities,2771,35690.77,3325.82,9.32,rb_annex7_2024-25,14
+2021-22,68,Research & development,Natural sciences and engineering,351,190.88,51.45,26.95,rb_annex7_2024-25,14
+2021-22,69,Education,Secondary/senior secondary education,13996,3781.59,1086.84,28.74,rb_annex7_2024-25,15
+2021-22,70,Social & community work,Social activities with WORK accommodation (orphanages and homes for the aged),4678,89.06,26.99,30.31,rb_annex7_2024-25,15
+2021-22,71,Other services,Hair dressing and other beauty treatment,236855,117416.18,33883.77,28.86,rb_annex7_2024-25,15
+2021-22,72,"Power, gas & water","Production, collection and distribution of electricity",8063,61626.81,7020.73,11.39,rb_annex7_2024-25,15
+2021-22,73,Construction,Building installation,46793,33629.96,7183.13,21.36,rb_annex7_2024-25,15
+2021-22,74,Real estate,Other real estate/renting services n.e.c,38483,26122.43,4552.78,17.43,rb_annex7_2024-25,15
+2021-22,75,Machinery rental,Renting of land transport equipment,2299,1345.08,284.58,21.16,rb_annex7_2024-25,15
+2021-22,76,Hotels & restaurants,Hotels Nonstar rated Hotels,2,10.1,4.05,40.1,rb_annex7_2024-25,15
+2021-22,77,Transport & logistics,Passenger land transport,11,3561.71,730,20.5,rb_annex7_2024-25,15
+2021-22,78,Telecom & posts,Basic telecom services,4,19973.22,3253.89,16.29,rb_annex7_2024-25,15
+2021-22,79,Other services,SERVICES-Other Other n.e.c. services n.e.c.,22,4535.95,1893.66,41.75,rb_annex7_2024-25,15
+2021-22,80,"Power, gas & water","Production, collection and distribution of electricity",23,43898.73,7956.76,18.13,rb_annex7_2024-25,15
+2021-22,81,Real estate,Other real estate/renting services n.e.c,2,57.4,14.35,25,rb_annex7_2024-25,15
+2022-23,1,Agriculture & allied,Agricultural and animal husbandry services,8861,1241.27,209.49,16.88,rb_allrec_2025-26,48
+2022-23,2,Agriculture & allied,Raising of poultry and production of eggs,745,1128.54,278,24.63,rb_allrec_2025-26,48
+2022-23,3,Agriculture & allied,Growing and manufacturing of tea,1184,1195.12,200.77,16.8,rb_allrec_2025-26,48
+2022-23,4,Agriculture & allied,Others,15506,4422.63,690.2,15.61,rb_allrec_2025-26,48
+2022-23,5,Fishing,"Services related to marine and fresh water fisheries, fish hatcheries and fish farms",97,35.54,8.37,23.55,rb_allrec_2025-26,48
+2022-23,6,Fishing,Others,734,717.84,50.91,7.09,rb_allrec_2025-26,48
+2022-23,7,Mining & quarrying,Extraction of crude petroleum and natural gas,154,75673.71,16490.5,21.79,rb_allrec_2025-26,48
+2022-23,8,Mining & quarrying,Mining and agglomeration of hard coal,123,77359.05,15063.71,19.47,rb_allrec_2025-26,48
+2022-23,9,Mining & quarrying,"Mining of nonferrous metal ores, except uranium and thorium ores",62,16012,5059.27,31.6,rb_allrec_2025-26,48
+2022-23,10,Mining & quarrying,Mining of iron ores,224,20382.55,4597.52,22.56,rb_allrec_2025-26,48
+2022-23,11,Mining & quarrying,Extraction and agglomeration of peat,4251,9342.74,2568.74,27.49,rb_allrec_2025-26,48
+2022-23,12,Manufacturing,Manufacture of refined petroleum products,444,105237.85,19256.46,18.3,rb_allrec_2025-26,48
+2022-23,13,Manufacturing,"Manufacture of pharmaceuticals, medicinal chemicals and botanical products",7499,98961.47,21779.13,22.01,rb_allrec_2025-26,48
+2022-23,14,Manufacturing,Manufacture of motor vehicles,639,62225.19,16561.44,26.62,rb_allrec_2025-26,48
+2022-23,15,Manufacturing,Manufacture of parts & accessories of motor vehicles & engines,3439,48354.62,12753.4,26.37,rb_allrec_2025-26,48
+2022-23,16,Manufacturing,Manufacture of steel products,4188,53968.76,8953.34,16.59,rb_allrec_2025-26,48
+2022-23,17,Manufacturing,Manufacture of other chemical products,4888,50200.15,11982.05,23.87,rb_allrec_2025-26,48
+2022-23,18,Manufacturing,Manufacture of tobacco products,350,27659.84,6570.68,23.76,rb_allrec_2025-26,48
+2022-23,19,Manufacturing,Manufacture of textiles (other than by handloom),9729,27569.07,5701.99,20.68,rb_allrec_2025-26,49
+2022-23,20,Manufacturing,Manufacture of electrical machinery and apparatus,2883,6848.38,1664.52,24.31,rb_allrec_2025-26,49
+2022-23,21,Manufacturing,"Manufacture of cement, lime and plaster",696,17971.76,4168.49,23.19,rb_allrec_2025-26,49
+2022-23,22,Manufacturing,Manufacture of other food products,5116,26722.4,5661.08,21.18,rb_allrec_2025-26,49
+2022-23,23,Manufacturing,"Manufacture of Radio, Television, communication equipment and apparatus",313,8371.05,2239.88,26.76,rb_allrec_2025-26,49
+2022-23,24,Manufacturing,Manufacture of soap and detergents,383,6631.7,1396.43,21.06,rb_allrec_2025-26,49
+2022-23,25,Manufacturing,Manufacture of fertilizers and nitrogen compounds,1211,17829.68,4146.43,23.26,rb_allrec_2025-26,49
+2022-23,26,Manufacturing,Manufacture of rubber products,1213,9312.49,2275.02,24.43,rb_allrec_2025-26,49
+2022-23,27,Manufacturing,"Manufacture of paints, varnishes and similar coatings",815,9960.49,2567.62,25.78,rb_allrec_2025-26,49
+2022-23,28,Manufacturing,Manufacture of plastic products,3821,8782.22,2138.6,24.35,rb_allrec_2025-26,49
+2022-23,29,Manufacturing,Manufacture of paper and paper products,2952,12461.89,2517.78,20.2,rb_allrec_2025-26,49
+2022-23,30,Manufacturing,Manufacture of engines and turbines,222,10758.78,2354.89,21.89,rb_allrec_2025-26,49
+2022-23,31,Manufacturing,Others,105659,388718,91356.01,23.5,rb_allrec_2025-26,49
+2022-23,32,"Power, gas & water","Production, collection and distribution of electricity",5872,137397.91,17124.45,12.46,rb_allrec_2025-26,49
+2022-23,33,"Power, gas & water",Manufacture and distribution of gas,459,12106.82,2439.76,20.15,rb_allrec_2025-26,49
+2022-23,34,Construction,"Construction and maintenance of roads, rails, bridges, tunnels, ports, harbour, runways etc.",5995,69706.57,12268.96,17.6,rb_allrec_2025-26,49
+2022-23,35,Construction,Building of complete constructions or parts civil contractors,19262,19332.09,4484.77,23.2,rb_allrec_2025-26,49
+2022-23,36,Real estate,Developing and sub- dividing real estate into lots,9851,12386.49,2449.34,19.77,rb_allrec_2025-26,49
+2022-23,37,Real estate,Operating of real estate of self-owned buildings(residential and nonresidential),3902,11007.38,1442.67,13.11,rb_allrec_2025-26,49
+2022-23,38,Real estate,"Purchase, sale and letting of leased buildings(residential and nonresidential)",6444,7641.22,1313.1,17.18,rb_allrec_2025-26,50
+2022-23,39,Real estate,Real estate activities on a fee or contract basis,6509,2571,534.59,20.79,rb_allrec_2025-26,50
+2022-23,40,Trade (wholesale & retail),Wholesale of electronic parts & equipment,3978,9018.58,2249.79,24.95,rb_allrec_2025-26,50
+2022-23,41,Trade (wholesale & retail),Wholesale and retail sale of motor vehicles,4236,7584.79,1594.76,21.03,rb_allrec_2025-26,50
+2022-23,42,Trade (wholesale & retail),"Wholesale of other machinery, equipment and supplies",3299,4283.87,1109.82,25.91,rb_allrec_2025-26,50
+2022-23,43,Trade (wholesale & retail),Others,187265,149062.52,35455.53,23.79,rb_allrec_2025-26,50
+2022-23,44,Transport & logistics,Freight transport by road,4540,5954.12,1368.08,22.98,rb_allrec_2025-26,50
+2022-23,45,Financial services,"Commercial banks, saving banks and discount houses",344,358995.76,75190.5,20.94,rb_allrec_2025-26,50
+2022-23,46,Financial services,Commercial loan activities,2264,81510.67,13349.6,16.38,rb_allrec_2025-26,50
+2022-23,47,Financial services,Others,49726,338570.81,100767.16,29.76,rb_allrec_2025-26,50
+2022-23,48,IT services,Software development,27627,243374.08,60556.7,24.88,rb_allrec_2025-26,50
+2022-23,49,IT services,Other IT enabled SERVICES,27614,69211.38,18018.97,26.03,rb_allrec_2025-26,50
+2022-23,50,IT services,BPO SERVICES,2149,13535.14,3590.86,26.53,rb_allrec_2025-26,50
+2022-23,51,IT services,Computer training and educational institutes,20807,18576.89,5530.97,29.77,rb_allrec_2025-26,50
+2022-23,52,Research & development,Other Research & Development activities n.e.c.,2156,3677.8,894.58,24.32,rb_allrec_2025-26,50
+2022-23,53,Professional services,Engineering and technical consultancy,5289,6077.03,1908.8,31.41,rb_allrec_2025-26,50
+2022-23,54,Professional services,Business and management consultancy activities,8471,5854.72,1547.39,26.43,rb_allrec_2025-26,50
+2022-23,55,Professional services,Advertising,2555,2397.9,627.26,26.16,rb_allrec_2025-26,50
+2022-23,56,Professional services,Architectural profession,1199,427.54,112.85,26.4,rb_allrec_2025-26,50
+2022-23,57,Professional services,Others,23548,6419.39,1746.01,27.2,rb_allrec_2025-26,50
+2022-23,58,Education,Primary education,759,467.13,114.93,24.6,rb_allrec_2025-26,51
+2022-23,59,Healthcare,Speciality and super speciality hospitals,2492,11428.83,2699.09,23.62,rb_allrec_2025-26,51
+2022-23,60,Healthcare,Diagnostic centres,2019,1862.92,437.61,23.49,rb_allrec_2025-26,51
+2022-23,61,Healthcare,General hospitals,3178,2672.32,666,24.92,rb_allrec_2025-26,51
+2022-23,62,Healthcare,Others,16002,5769.84,1598.92,27.71,rb_allrec_2025-26,51
+2022-23,63,Media & entertainment,Television channels broadcast,468,4961.3,1330.03,26.81,rb_allrec_2025-26,51
+2022-23,64,Media & entertainment,Others,6826,5555.82,1337.01,24.07,rb_allrec_2025-26,51
+2022-23,65,Hotels & restaurants,All sectors,21966,19077.44,4351.25,22.81,rb_allrec_2025-26,51
+2022-23,66,Transport & logistics,Others,19618,40249.25,7885.44,19.59,rb_allrec_2025-26,51
+2022-23,67,Telecom & posts,Activities of the cable operators,2828,50853.81,6079.32,11.95,rb_allrec_2025-26,51
+2022-23,68,Research & development,All sectors,314,142.64,36.73,25.75,rb_allrec_2025-26,51
+2022-23,69,Education,All sectors,15109,5425.28,1430.3,26.36,rb_allrec_2025-26,51
+2022-23,70,Social & community work,All Sectors,5296,170.87,58.9,34.47,rb_allrec_2025-26,51
+2022-23,71,"Power, gas & water","Collection, purification and distribution of water",1798,3172.5,412.79,13.01,rb_allrec_2025-26,51
+2022-23,72,Construction,Building completion,50078,42866.17,9173.3,21.4,rb_allrec_2025-26,51
+2022-23,73,Real estate,Other real estate/renting services n.e.c,39402,29381.08,5797.98,19.73,rb_allrec_2025-26,51
+2022-23,74,Machinery rental,Renting of agricultural Renting of agricultural machinery and equipment machinery and equipment,2427,1953.33,430.07,22.02,rb_allrec_2025-26,51
+2022-23,75,Other services,,261524,181448.38,63230.8,34.85,rb_allrec_2025-26,51
+2023-24,1,Agriculture & allied,Agricultural and animal husbandry services,10527,1249.08,222.68,17.83,rb_annex7_2026-27,17
+2023-24,2,Agriculture & allied,Raising of poultry and production of eggs,796,1530.22,350.38,22.9,rb_annex7_2026-27,17
+2023-24,3,Agriculture & allied,Growing and manufacturing of tea,1201,859.99,159.79,18.58,rb_annex7_2026-27,17
+2023-24,4,Agriculture & allied,Others,17486,5300.32,929.92,17.54,rb_annex7_2026-27,17
+2023-24,5,Fishing,"Services related to marine and fresh water fisheries, fish hatcheries and fish farms",99,28.8,6.15,21.35,rb_annex7_2026-27,17
+2023-24,6,Fishing,Others,696,199.07,44.82,22.51,rb_annex7_2026-27,17
+2023-24,7,Mining & quarrying,Extraction of crude petroleum and natural gas,144,74688.14,15749.08,21.09,rb_annex7_2026-27,17
+2023-24,8,Mining & quarrying,Mining and agglomeration of hard coal,162,75806.15,18045.45,23.8,rb_annex7_2026-27,17
+2023-24,9,Mining & quarrying,"Mining of nonferrous metal ores, except uranium and thorium ores",49,10782.96,2679.9,24.85,rb_annex7_2026-27,17
+2023-24,10,Mining & quarrying,Mining of iron ores,219,27777.81,6717.35,24.18,rb_annex7_2026-27,17
+2023-24,11,Mining & quarrying,"Quarrying of stones (marble/granite/dolomite), sand and clay",1135,604.27,142.08,23.51,rb_annex7_2026-27,17
+2023-24,12,Mining & quarrying,Others,3220,14831.4,3902.94,26.32,rb_annex7_2026-27,17
+2023-24,13,Manufacturing,Manufacture of refined petroleum products,444,198390.58,40882.18,20.61,rb_annex7_2026-27,17
+2023-24,14,Manufacturing,"Manufacture of pharmaceuticals, medicinal chemicals and botanical products",7753,120755,25931.6,21.47,rb_annex7_2026-27,17
+2023-24,15,Manufacturing,Manufacture of motor vehicles,693,95473.31,24550.07,25.71,rb_annex7_2026-27,17
+2023-24,16,Manufacturing,Manufacture of parts & accessories of motor vehicles & engines,3530,60755.53,15957.75,26.27,rb_annex7_2026-27,18
+2023-24,17,Manufacturing,Manufacture of steel products,4283,57254.69,9694.16,16.93,rb_annex7_2026-27,18
+2023-24,18,Manufacturing,Manufacture of other chemical products,5082,45688.36,11044.47,24.17,rb_annex7_2026-27,18
+2023-24,19,Manufacturing,Manufacture of tobacco products,348,29446.38,6715.92,22.81,rb_annex7_2026-27,18
+2023-24,20,Manufacturing,Manufacture of textiles (other than by handloom),10085,24655.86,4966.31,20.14,rb_annex7_2026-27,18
+2023-24,21,Manufacturing,Manufacture of textiles using handlooms (khadi),851,740.19,180.23,24.35,rb_annex7_2026-27,18
+2023-24,22,Manufacturing,Manufacture of electrical machinery and apparatus,3132,10094.57,2509.22,24.86,rb_annex7_2026-27,18
+2023-24,23,Manufacturing,"Manufacture of cement, lime and plaster",695,23702.9,3914.79,16.52,rb_annex7_2026-27,18
+2023-24,24,Manufacturing,Manufacture of other food products,5289,15051.84,3626.55,24.09,rb_annex7_2026-27,18
+2023-24,25,Manufacturing,"Manufacture of Radio, Television, communication equipment and apparatus",336,16459.41,3747.67,22.77,rb_annex7_2026-27,18
+2023-24,26,Manufacturing,Manufacture of plastic products and plastics in primary forms and of synthetic rubber,4528,12381.17,2940.04,23.75,rb_annex7_2026-27,18
+2023-24,27,Manufacturing,Manufacture of paper and paper products,3014,10323.96,2364.45,22.9,rb_annex7_2026-27,18
+2023-24,28,Manufacturing,"Manufacture of paints, varnishes and similar coatings",844,13938.56,3464.69,24.86,rb_annex7_2026-27,18
+2023-24,29,Manufacturing,Manufacture of Machine Tools and Machinery,3103,10021.34,2584.23,25.79,rb_annex7_2026-27,18
+2023-24,30,Manufacturing,Manufacture of jewellery,2128,10024.38,2379.72,23.74,rb_annex7_2026-27,18
+2023-24,31,Manufacturing,Manufacture of fabricated metal products,2469,7113.09,1638.41,23.03,rb_annex7_2026-27,18
+2023-24,32,Manufacturing,Manufacture of wearing apparel,2524,9465.54,1943.5,20.53,rb_annex7_2026-27,18
+2023-24,33,Manufacturing,"Rice, dal and Flour milling",3290,6422.48,1510.27,23.52,rb_annex7_2026-27,18
+2023-24,34,Manufacturing,Manufacture of fertilizers and nitrogen compounds,1258,14432.6,2707.29,18.76,rb_annex7_2026-27,19
+2023-24,35,Manufacturing,Others,97298,465668.8,110577.19,23.75,rb_annex7_2026-27,19
+2023-24,36,"Power, gas & water","Production, collection and distribution of electricity",6665,170998.44,20635.69,12.07,rb_annex7_2026-27,19
+2023-24,37,"Power, gas & water",Manufacture and distribution of gas,512,16542.51,3627.47,21.93,rb_annex7_2026-27,19
+2023-24,38,"Power, gas & water","Collection, purification and distribution of water and other essential commodity services",1785,3726.17,545.75,14.65,rb_annex7_2026-27,19
+2023-24,39,Construction,Construction and maintenance,47978,122094.81,25138.55,20.59,rb_annex7_2026-27,19
+2023-24,40,Construction,"Building Completion, installation, complete constructions or parts civil contractors and site preparation",29074,32985.88,7204.96,21.84,rb_annex7_2026-27,19
+2023-24,41,Real estate,Developing and sub- dividing real estate into lots,10110,18506.8,2971.42,16.06,rb_annex7_2026-27,19
+2023-24,42,Real estate,Operating of real estate of self-owned buildings(residential and non-residential),4032,9357.75,1819.92,19.45,rb_annex7_2026-27,19
+2023-24,43,Real estate,"Purchase, sale and letting of leased buildings(residential and non-residential)",6840,7859.14,1366.87,17.39,rb_annex7_2026-27,19
+2023-24,44,Real estate,Real estate activities on a fee or contract basis,6895,3107.6,803.45,25.85,rb_annex7_2026-27,19
+2023-24,45,Real estate,Others,40335,44393.66,6465.65,14.56,rb_annex7_2026-27,19
+2023-24,46,Trade (wholesale & retail),Wholesale of electronic parts & equipment,4228,11895.43,3154.38,26.52,rb_annex7_2026-27,19
+2023-24,47,Trade (wholesale & retail),Wholesale and retail sale of motor vehicles; motor parts and accessories,6264,10335.67,2305.52,22.31,rb_annex7_2026-27,19
+2023-24,48,Trade (wholesale & retail),"Wholesale of other machinery, equipment and supplies",3520,5114.5,1268.25,24.8,rb_annex7_2026-27,19
+2023-24,49,Trade (wholesale & retail),Retail sale of all other products,89698,70225.53,14157.14,20.16,rb_annex7_2026-27,20
+2023-24,50,Trade (wholesale & retail),Wholesale of all other products,99026,106590.76,24924.81,23.38,rb_annex7_2026-27,20
+2023-24,51,Trade (wholesale & retail),Others,4095,2681.22,605.43,22.58,rb_annex7_2026-27,20
+2023-24,52,Transport & logistics,Others,4823,6115.53,1375.07,22.48,rb_annex7_2026-27,20
+2023-24,53,Transport & logistics,Travel agencies and tour operators,6739,4647.7,928.65,19.98,rb_annex7_2026-27,20
+2023-24,54,Transport & logistics,Others,14058,47269.58,7575.79,16.03,rb_annex7_2026-27,20
+2023-24,55,Financial services,"Commercial banks, saving banks and discount houses",343,465430.91,91741.46,19.71,rb_annex7_2026-27,20
+2023-24,56,Financial services,Commercial loan activities,2283,82376.72,18000.8,21.85,rb_annex7_2026-27,20
+2023-24,57,Financial services,"Stock brokers, sub- brokers and related activities",3996,46693.75,10521.28,22.53,rb_annex7_2026-27,20
+2023-24,58,Financial services,Investment activities,17330,67192.31,63089.7,93.89,rb_annex7_2026-27,20
+2023-24,59,Financial services,Others,29613,306843.73,60873.31,19.84,rb_annex7_2026-27,20
+2023-24,60,IT services,Software development,29004,265433.71,66609.2,25.09,rb_annex7_2026-27,20
+2023-24,61,IT services,Other IT enabled Services,29299,73133.69,20169.06,27.58,rb_annex7_2026-27,20
+2023-24,62,IT services,BPO Services,2123,17850.54,4776.65,26.76,rb_annex7_2026-27,20
+2023-24,63,IT services,Computer training and educational institutes,1942,671.2,147.22,21.93,rb_annex7_2026-27,20
+2023-24,64,IT services,Other computation related services n.e.c.,6075,4886.71,1518.25,31.07,rb_annex7_2026-27,20
+2023-24,65,IT services,Other software consultancy,11982,9592.47,3327.4,34.69,rb_annex7_2026-27,20
+2023-24,66,IT services,Others,2555,5552.15,1477.6,26.61,rb_annex7_2026-27,20
+2023-24,67,Research & development,All,2790,3879.95,1236.44,31.87,rb_annex7_2026-27,20
+2023-24,68,Professional services,Engineering and technical consultancy,5733,8372.02,2552.44,30.49,rb_annex7_2026-27,21
+2023-24,69,Professional services,"Accounting, book-keeping and auditing profession",3048,363.29,90.2,24.83,rb_annex7_2026-27,21
+2023-24,70,Professional services,,8981,5851.72,1807.14,30.88,rb_annex7_2026-27,21
+2023-24,71,Professional services,Advertising,2648,2687.88,770.74,28.67,rb_annex7_2026-27,21
+2023-24,72,Professional services,Others,22721,7272.54,2005.66,27.58,rb_annex7_2026-27,21
+2023-24,73,Education,Coaching centres and tuitions,3718,1099.24,301.61,27.44,rb_annex7_2026-27,21
+2023-24,74,Education,Others,13542,4737.11,1212.27,25.59,rb_annex7_2026-27,21
+2023-24,75,Healthcare,Speciality and super speciality hospitals,2610,13946.95,3307.69,23.72,rb_annex7_2026-27,21
+2023-24,76,Healthcare,"Medical suppliers, agencies and stores",4396,1240.25,328.32,26.47,rb_annex7_2026-27,21
+2023-24,77,Healthcare,General hospitals,3409,2446.61,575.98,23.54,rb_annex7_2026-27,21
+2023-24,78,Healthcare,Diagnostic centres,2122,2190.45,495.36,22.61,rb_annex7_2026-27,21
+2023-24,79,Healthcare,Medical Education,2436,560.61,140.57,25.07,rb_annex7_2026-27,21
+2023-24,80,Healthcare,Others,10466,5722.59,1421.96,24.85,rb_annex7_2026-27,21
+2023-24,81,Media & entertainment,Television channels broadcast,450,5037.46,1196.29,23.75,rb_annex7_2026-27,21
+2023-24,82,Media & entertainment,Motion picture production,1519,2691.68,587.16,21.81,rb_annex7_2026-27,21
+2023-24,83,Media & entertainment,Others,5615,9879.39,1614.77,16.34,rb_annex7_2026-27,21
+2023-24,84,Hotels & restaurants,All,23356,25061.06,4375.63,17.46,rb_annex7_2026-27,21
+2023-24,85,Telecom & posts,Activities of the cable operators,429,356.24,33.01,9.27,rb_annex7_2026-27,21
+2023-24,86,Telecom & posts,Others,2523,65763.42,6430.47,9.78,rb_annex7_2026-27,21
+2023-24,87,Social & community work,All,6593,183.72,54.17,29.49,rb_annex7_2026-27,21
+2023-24,88,Machinery rental,All,2566,2933.24,571.56,19.49,rb_annex7_2026-27,21
+2023-24,89,Other services,Event Management,2611,682.08,176.17,25.83,rb_annex7_2026-27,21
+2023-24,90,Other services,All Others,265632,225642.61,62943.1,27.9,rb_annex7_2026-27,21
+2023-24,91,Not specified,,9443,7494.81,1525.63,20.36,rb_annex7_2026-27,21

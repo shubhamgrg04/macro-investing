@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India market map</title>
+<meta name="description" content="Valuations, momentum, breadth, flows and sector rotation for the Indian stock market, updated daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-row">
+    <div class="masthead-left">
+      <h1 class="brand">India market map</h1>
+      <a class="app-link" href="company/">Company grid</a>
+      <a class="app-link" href="tax/">Tax map</a>
+    </div>
+    <p class="asof" id="asof" aria-live="polite"></p>
+  </div>
+</header>
+
+<div class="shell" id="app" hidden>
+  <aside class="side side-left" aria-label="Filters">
+    <section class="side-group" aria-labelledby="fg-view">
+      <h2 id="fg-view">View</h2>
+      <div class="filter">
+        <span class="filter-label" id="lbl-group">Compare</span>
+        <div class="seg cols-2" role="group" aria-labelledby="lbl-group" id="f-group"></div>
+      </div>
+      <div class="filter">
+        <span class="filter-label" id="lbl-period">Over</span>
+        <div class="seg cols-4" role="group" aria-labelledby="lbl-period" id="f-period"></div>
+      </div>
+      <div class="filter">
+        <label class="filter-label" for="f-focus">Close-up on</label>
+        <select id="f-focus"></select>
+        <button type="button" class="link" id="f-clear" hidden>Back to Nifty 500</button>
+      </div>
+    </section>
+    <section class="side-group" aria-labelledby="fg-stocks">
+      <h2 id="fg-stocks">Stock list</h2>
+      <label class="filter"><span class="filter-label">Search</span><input type="search" id="s-q" placeholder="Name or symbol" autocomplete="off"></label>
+      <label class="filter"><span class="filter-label">Industry</span><select id="s-ind"></select></label>
+      <div class="filter"><span class="filter-label" id="lbl-cap">Size</span><div class="seg cols-4" role="group" aria-labelledby="lbl-cap" id="s-cap"></div></div>
+      <div class="filter"><span class="filter-label" id="lbl-trend">Trend</span><div class="seg cols-4" role="group" aria-labelledby="lbl-trend" id="s-trend"></div></div>
+      <div class="filter"><span class="filter-label" id="lbl-screen">Show only</span><div class="seg cols-1" role="group" aria-labelledby="lbl-screen" id="s-screen"></div></div>
+      <p class="side-note"><span id="s-count" aria-live="polite"></span> <button type="button" class="link" id="s-reset" hidden>Clear stock filters</button></p>
+    </section>
+  </aside>
+
+<main class="main">
+  <section class="panel" id="sec-focus" aria-labelledby="focus-title">
+    <div class="panel-head">
+      <h2 id="focus-title"></h2>
+      <p class="sub" id="focus-sub"></p>
+    </div>
+    <div class="focus-grid">
+      <figure class="chart-fig">
+        <figcaption id="focus-cap"></figcaption>
+        <div id="focus-chart" class="chart"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="panel" id="sec-perf" aria-labelledby="perf-title">
+    <div class="panel-head">
+      <h2 id="perf-title">What is leading and what is lagging</h2>
+      <p class="sub">Price change over each period. Select a row for a close-up; select a column heading to sort.</p>
+    </div>
+    <div class="table-scroll"><table class="grid" id="perf"></table></div>
+  </section>
+
+  <section class="panel" id="sec-rot" aria-labelledby="rot-title">
+    <div class="panel-head">
+      <h2 id="rot-title">Where leadership is rotating</h2>
+      <p class="sub">Each dot compares a sector with the Nifty 500. Further right means it has been beating the market; higher up means that edge is growing. Sectors tend to travel clockwise: improving, leading, weakening, lagging. Point at a dot to see its path over the last six weeks. This section always shows sectors, whatever is chosen under Compare.</p>
+    </div>
+    <div class="rot-grid">
+      <div id="rot" class="chart"></div>
+      <div class="quads" id="quads"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="sec-val" aria-labelledby="val-title">
+    <div class="panel-head">
+      <h2 id="val-title">What is cheap and what is expensive</h2>
+      <p class="sub">Each bar spans a group's own five-year range, leaving out the most extreme 2% of days at each end. The shaded part is where it spent the middle half of that time, the tick is the median and the dot is today.</p>
+      <div class="seg" role="group" aria-label="Valuation measure" id="f-val"></div>
+    </div>
+    <div id="val" class="strips"></div>
+  </section>
+
+  <section class="panel" id="sec-earn" aria-labelledby="earn-title">
+    <div class="panel-head">
+      <h2 id="earn-title">Are earnings keeping up with prices</h2>
+      <p class="sub">Prices can rise because companies earn more, or because investors pay more for each rupee of earnings. The first tends to last; the second can reverse. Earnings here are the trailing twelve months, worked out from each index's price and published P/E.</p>
+    </div>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption id="earn-growth-cap"></figcaption>
+        <div id="earn-growth" class="chart"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption id="earn-level-cap"></figcaption>
+        <div id="earn-level" class="chart"></div>
+      </figure>
+    </div>
+    <figure class="chart-fig">
+      <figcaption id="earn-split-cap"></figcaption>
+      <div class="seg" role="group" aria-label="Period for the earnings split" id="f-earn"></div>
+      <div id="earn-split" class="split"></div>
+      <p class="note">Price change is earnings growth compounded with the change in P/E, so the two bars account for the whole move. Index members change over time, which shifts these figures a little.</p>
+    </figure>
+  </section>
+
+  <section class="panel" id="sec-breadth" aria-labelledby="breadth-title">
+    <div class="panel-head">
+      <h2 id="breadth-title">How many stocks are taking part</h2>
+      <p class="sub">A rally carried by most stocks is sturdier than one carried by a few. Counts cover today's Nifty 500 members.</p>
+    </div>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption>Share of Nifty 500 stocks above their 50-day and 200-day average price</figcaption>
+        <div id="breadth-line" class="chart"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption>Stocks at a one-year high minus stocks at a one-year low, each day</figcaption>
+        <div id="breadth-hl" class="chart"></div>
+      </figure>
+    </div>
+    <figure class="chart-fig">
+      <figcaption id="breadth-bars-cap"></figcaption>
+      <div id="breadth-bars" class="hbars"></div>
+    </figure>
+  </section>
+
+  <section class="panel" id="sec-flow" aria-labelledby="flow-title">
+    <div class="panel-head">
+      <h2 id="flow-title">Who is buying and who is selling</h2>
+      <p class="sub">Net buying in the cash market by foreign investors (FII) and domestic institutions (DII), in ₹ crore.</p>
+    </div>
+    <dl class="tiles" id="flow-tiles"></dl>
+    <div class="two-col">
+      <figure class="chart-fig">
+        <figcaption>Foreign investors, net buying each day</figcaption>
+        <div id="flow-fii" class="chart"></div>
+      </figure>
+      <figure class="chart-fig">
+        <figcaption>Domestic institutions, net buying each day</figcaption>
+        <div id="flow-dii" class="chart"></div>
+      </figure>
+    </div>
+    <figure class="chart-fig">
+      <figcaption>Running total of net buying over the period shown</figcaption>
+      <div id="flow-cum" class="chart"></div>
+    </figure>
+    <figure class="chart-fig">
+      <figcaption id="share-cap"></figcaption>
+      <div id="share" class="hbars"></div>
+      <p class="note">Exchanges do not publish institutional flows by sector each day. This uses each group's share of Nifty 500 traded value instead: the last five sessions against the last sixty.</p>
+    </figure>
+  </section>
+
+  <section class="panel" id="sec-stocks" aria-labelledby="stocks-title">
+    <div class="panel-head">
+      <h2 id="stocks-title">Stocks</h2>
+      <p class="sub" id="stocks-sub"></p>
+    </div>
+    <div class="table-scroll"><table class="grid" id="stocks"></table></div>
+    <p class="more"><button type="button" class="btn" id="s-more">Show 50 more</button></p>
+  </section>
+
+  <footer class="foot">
+    <p id="foot-sources"></p>
+    <p>Index levels, P/E, P/B and dividend yield come from NSE's daily index file; stock prices and delivery from NSE's daily bhavcopy; FII and DII flows from NSE and Moneycontrol. Stock returns are adjusted for splits and bonuses, not dividends. This page describes the market; it is not investment advice.</p>
+  </footer>
+</main>
+
+  <aside class="side side-right" aria-label="On this page">
+    <h2 id="map-title">On this page</h2>
+    <nav class="minimap" id="minimap" aria-labelledby="map-title"></nav>
+  </aside>
+</div>
+
+<div class="state" id="state" role="status">Loading market data…</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

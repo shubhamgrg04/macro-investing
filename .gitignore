@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+
+# company grid page data: generated from data/enduring by `python3 -m enduring.update`
+site/company/data/
+
+# tax map originals (PDFs, ~45 MB): re-fetched by `python3 -m taxes.extract`; their URLs and
+# SHA-256 hashes are in data/tax/sources.csv
+data/tax/raw/

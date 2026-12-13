@@ -1,0 +1,361 @@
+measure,year,year_kind,category,value,source,page
+returns_filed,2013-14,FY,Individual,35043126,itd_timeseries,12
+returns_filed,2014-15,FY,Individual,37408937,itd_timeseries,12
+returns_filed,2015-16,FY,Individual,42925794,itd_timeseries,12
+returns_filed,2016-17,FY,Individual,52205021,itd_timeseries,12
+returns_filed,2017-18,FY,Individual,64558970,itd_timeseries,12
+returns_filed,2018-19,FY,Individual,63250002,itd_timeseries,12
+returns_filed,2019-20,FY,Individual,63898872,itd_timeseries,12
+returns_filed,2020-21,FY,Individual,69489484,itd_timeseries,12
+returns_filed,2021-22,FY,Individual,68647490,itd_timeseries,12
+returns_filed,2022-23,FY,Individual,73311873,itd_timeseries,12
+returns_filed,2023-24,FY,Individual,81390736,itd_timeseries,12
+returns_filed,2024-25,FY,Individual,86865490,itd_timeseries,12
+returns_filed,2013-14,FY,Huf,955457,itd_timeseries,12
+returns_filed,2014-15,FY,Huf,966500,itd_timeseries,12
+returns_filed,2015-16,FY,Huf,1042522,itd_timeseries,12
+returns_filed,2016-17,FY,Huf,1163543,itd_timeseries,12
+returns_filed,2017-18,FY,Huf,1288544,itd_timeseries,12
+returns_filed,2018-19,FY,Huf,1214410,itd_timeseries,12
+returns_filed,2019-20,FY,Huf,1192227,itd_timeseries,12
+returns_filed,2020-21,FY,Huf,1262864,itd_timeseries,12
+returns_filed,2021-22,FY,Huf,1266524,itd_timeseries,12
+returns_filed,2022-23,FY,Huf,1274426,itd_timeseries,12
+returns_filed,2023-24,FY,Huf,1312454,itd_timeseries,12
+returns_filed,2024-25,FY,Huf,1370123,itd_timeseries,12
+returns_filed,2013-14,FY,Firm,960640,itd_timeseries,12
+returns_filed,2014-15,FY,Firm,992134,itd_timeseries,12
+returns_filed,2015-16,FY,Firm,1110762,itd_timeseries,12
+returns_filed,2016-17,FY,Firm,1181369,itd_timeseries,12
+returns_filed,2017-18,FY,Firm,1393792,itd_timeseries,12
+returns_filed,2018-19,FY,Firm,1409744,itd_timeseries,12
+returns_filed,2019-20,FY,Firm,1365975,itd_timeseries,12
+returns_filed,2020-21,FY,Firm,1527175,itd_timeseries,12
+returns_filed,2021-22,FY,Firm,1519326,itd_timeseries,12
+returns_filed,2022-23,FY,Firm,1573766,itd_timeseries,12
+returns_filed,2023-24,FY,Firm,1654877,itd_timeseries,12
+returns_filed,2024-25,FY,Firm,1728795,itd_timeseries,12
+returns_filed,2013-14,FY,Company,715005,itd_timeseries,12
+returns_filed,2014-15,FY,Company,753508,itd_timeseries,12
+returns_filed,2015-16,FY,Company,780470,itd_timeseries,12
+returns_filed,2016-17,FY,Company,803990,itd_timeseries,12
+returns_filed,2017-18,FY,Company,942834,itd_timeseries,12
+returns_filed,2018-19,FY,Company,964862,itd_timeseries,12
+returns_filed,2019-20,FY,Company,933867,itd_timeseries,12
+returns_filed,2020-21,FY,Company,1023751,itd_timeseries,12
+returns_filed,2021-22,FY,Company,1059314,itd_timeseries,12
+returns_filed,2022-23,FY,Company,1088414,itd_timeseries,12
+returns_filed,2023-24,FY,Company,1146117,itd_timeseries,12
+returns_filed,2024-25,FY,Company,1211364,itd_timeseries,12
+returns_filed,2013-14,FY,Trust (AOP),183712,itd_timeseries,12
+returns_filed,2014-15,FY,Trust (AOP),188157,itd_timeseries,12
+returns_filed,2015-16,FY,Trust (AOP),275810,itd_timeseries,12
+returns_filed,2016-17,FY,Trust (AOP),264519,itd_timeseries,12
+returns_filed,2017-18,FY,Trust (AOP),292047,itd_timeseries,12
+returns_filed,2018-19,FY,Trust (AOP),292173,itd_timeseries,12
+returns_filed,2019-20,FY,Trust (AOP),283579,itd_timeseries,12
+returns_filed,2020-21,FY,Trust (AOP),310468,itd_timeseries,12
+returns_filed,2021-22,FY,Trust (AOP),286049,itd_timeseries,12
+returns_filed,2022-23,FY,Trust (AOP),286997,itd_timeseries,12
+returns_filed,2023-24,FY,Trust (AOP),314183,itd_timeseries,12
+returns_filed,2024-25,FY,Trust (AOP),324707,itd_timeseries,12
+returns_filed,2013-14,FY,Other AOP/BOI,105548,itd_timeseries,12
+returns_filed,2014-15,FY,Other AOP/BOI,111004,itd_timeseries,12
+returns_filed,2015-16,FY,Other AOP/BOI,153221,itd_timeseries,12
+returns_filed,2016-17,FY,Other AOP/BOI,168046,itd_timeseries,12
+returns_filed,2017-18,FY,Other AOP/BOI,214228,itd_timeseries,12
+returns_filed,2018-19,FY,Other AOP/BOI,211870,itd_timeseries,12
+returns_filed,2019-20,FY,Other AOP/BOI,209575,itd_timeseries,12
+returns_filed,2020-21,FY,Other AOP/BOI,268809,itd_timeseries,12
+returns_filed,2021-22,FY,Other AOP/BOI,254771,itd_timeseries,12
+returns_filed,2022-23,FY,Other AOP/BOI,266743,itd_timeseries,12
+returns_filed,2023-24,FY,Other AOP/BOI,299469,itd_timeseries,12
+returns_filed,2024-25,FY,Other AOP/BOI,329718,itd_timeseries,12
+returns_filed,2013-14,FY,Local authority,2815,itd_timeseries,12
+returns_filed,2014-15,FY,Local authority,2631,itd_timeseries,12
+returns_filed,2015-16,FY,Local authority,3394,itd_timeseries,12
+returns_filed,2016-17,FY,Local authority,3483,itd_timeseries,12
+returns_filed,2017-18,FY,Local authority,3959,itd_timeseries,12
+returns_filed,2018-19,FY,Local authority,3746,itd_timeseries,12
+returns_filed,2019-20,FY,Local authority,3396,itd_timeseries,12
+returns_filed,2020-21,FY,Local authority,4463,itd_timeseries,12
+returns_filed,2021-22,FY,Local authority,3877,itd_timeseries,12
+returns_filed,2022-23,FY,Local authority,3763,itd_timeseries,12
+returns_filed,2023-24,FY,Local authority,4085,itd_timeseries,12
+returns_filed,2024-25,FY,Local authority,4321,itd_timeseries,12
+returns_filed,2013-14,FY,Artificial juridical person,8653,itd_timeseries,12
+returns_filed,2014-15,FY,Artificial juridical person,8784,itd_timeseries,12
+returns_filed,2015-16,FY,Artificial juridical person,10382,itd_timeseries,12
+returns_filed,2016-17,FY,Artificial juridical person,10899,itd_timeseries,12
+returns_filed,2017-18,FY,Artificial juridical person,11455,itd_timeseries,12
+returns_filed,2018-19,FY,Artificial juridical person,10673,itd_timeseries,12
+returns_filed,2019-20,FY,Artificial juridical person,9593,itd_timeseries,12
+returns_filed,2020-21,FY,Artificial juridical person,11048,itd_timeseries,12
+returns_filed,2021-22,FY,Artificial juridical person,9283,itd_timeseries,12
+returns_filed,2022-23,FY,Artificial juridical person,9907,itd_timeseries,12
+returns_filed,2023-24,FY,Artificial juridical person,10239,itd_timeseries,12
+returns_filed,2024-25,FY,Artificial juridical person,10765,itd_timeseries,12
+returns_filed,2013-14,FY,Others,10,itd_timeseries,12
+returns_filed,2014-15,FY,Others,35,itd_timeseries,12
+returns_filed,2015-16,FY,Others,75,itd_timeseries,12
+returns_filed,2016-17,FY,Others,108,itd_timeseries,12
+returns_filed,2017-18,FY,Others,239,itd_timeseries,12
+returns_filed,2018-19,FY,Others,349,itd_timeseries,12
+returns_filed,2019-20,FY,Others,366,itd_timeseries,12
+returns_filed,2020-21,FY,Others,519,itd_timeseries,12
+returns_filed,2021-22,FY,Others,439,itd_timeseries,12
+returns_filed,2022-23,FY,Others,461,itd_timeseries,12
+returns_filed,2023-24,FY,Others,619,itd_timeseries,12
+returns_filed,2024-25,FY,Others,784,itd_timeseries,12
+returns_filed,2013-14,FY,Total,37974966,itd_timeseries,12
+returns_filed,2014-15,FY,Total,40431690,itd_timeseries,12
+returns_filed,2015-16,FY,Total,46302430,itd_timeseries,12
+returns_filed,2016-17,FY,Total,55800978,itd_timeseries,12
+returns_filed,2017-18,FY,Total,68706068,itd_timeseries,12
+returns_filed,2018-19,FY,Total,67357829,itd_timeseries,12
+returns_filed,2019-20,FY,Total,67897450,itd_timeseries,12
+returns_filed,2020-21,FY,Total,73898581,itd_timeseries,12
+returns_filed,2021-22,FY,Total,73047073,itd_timeseries,12
+returns_filed,2022-23,FY,Total,77816350,itd_timeseries,12
+returns_filed,2023-24,FY,Total,86132779,itd_timeseries,12
+returns_filed,2024-25,FY,Total,91846067,itd_timeseries,12
+return_filers,2013-14,FY,Individual,30497487,itd_timeseries,13
+return_filers,2014-15,FY,Individual,32372285,itd_timeseries,13
+return_filers,2015-16,FY,Individual,36138618,itd_timeseries,13
+return_filers,2016-17,FY,Individual,41593816,itd_timeseries,13
+return_filers,2017-18,FY,Individual,50989970,itd_timeseries,13
+return_filers,2018-19,FY,Individual,59544767,itd_timeseries,13
+return_filers,2019-20,FY,Individual,61130366,itd_timeseries,13
+return_filers,2020-21,FY,Individual,63171013,itd_timeseries,13
+return_filers,2021-22,FY,Individual,65461868,itd_timeseries,13
+return_filers,2022-23,FY,Individual,69690925,itd_timeseries,13
+return_filers,2023-24,FY,Individual,76370510,itd_timeseries,13
+return_filers,2024-25,FY,Individual,80880773,itd_timeseries,13
+return_filers,2013-14,FY,Huf,873754,itd_timeseries,13
+return_filers,2014-15,FY,Huf,891801,itd_timeseries,13
+return_filers,2015-16,FY,Huf,940830,itd_timeseries,13
+return_filers,2016-17,FY,Huf,1007753,itd_timeseries,13
+return_filers,2017-18,FY,Huf,1114038,itd_timeseries,13
+return_filers,2018-19,FY,Huf,1166432,itd_timeseries,13
+return_filers,2019-20,FY,Huf,1158601,itd_timeseries,13
+return_filers,2020-21,FY,Huf,1201502,itd_timeseries,13
+return_filers,2021-22,FY,Huf,1226587,itd_timeseries,13
+return_filers,2022-23,FY,Huf,1246413,itd_timeseries,13
+return_filers,2023-24,FY,Huf,1285421,itd_timeseries,13
+return_filers,2024-25,FY,Huf,1331881,itd_timeseries,13
+return_filers,2013-14,FY,Firm,881059,itd_timeseries,13
+return_filers,2014-15,FY,Firm,902948,itd_timeseries,13
+return_filers,2015-16,FY,Firm,983984,itd_timeseries,13
+return_filers,2016-17,FY,Firm,1060323,itd_timeseries,13
+return_filers,2017-18,FY,Firm,1208349,itd_timeseries,13
+return_filers,2018-19,FY,Firm,1318828,itd_timeseries,13
+return_filers,2019-20,FY,Firm,1298406,itd_timeseries,13
+return_filers,2020-21,FY,Firm,1410154,itd_timeseries,13
+return_filers,2021-22,FY,Firm,1451576,itd_timeseries,13
+return_filers,2022-23,FY,Firm,1510551,itd_timeseries,13
+return_filers,2023-24,FY,Firm,1588455,itd_timeseries,13
+return_filers,2024-25,FY,Firm,1662015,itd_timeseries,13
+return_filers,2013-14,FY,Company,636023,itd_timeseries,13
+return_filers,2014-15,FY,Company,670900,itd_timeseries,13
+return_filers,2015-16,FY,Company,692696,itd_timeseries,13
+return_filers,2016-17,FY,Company,715200,itd_timeseries,13
+return_filers,2017-18,FY,Company,799687,itd_timeseries,13
+return_filers,2018-19,FY,Company,847860,itd_timeseries,13
+return_filers,2019-20,FY,Company,840511,itd_timeseries,13
+return_filers,2020-21,FY,Company,924296,itd_timeseries,13
+return_filers,2021-22,FY,Company,971319,itd_timeseries,13
+return_filers,2022-23,FY,Company,1027200,itd_timeseries,13
+return_filers,2023-24,FY,Company,1080882,itd_timeseries,13
+return_filers,2024-25,FY,Company,1137872,itd_timeseries,13
+return_filers,2013-14,FY,Trust (AOP),160585,itd_timeseries,13
+return_filers,2014-15,FY,Trust (AOP),162854,itd_timeseries,13
+return_filers,2015-16,FY,Trust (AOP),179586,itd_timeseries,13
+return_filers,2016-17,FY,Trust (AOP),191969,itd_timeseries,13
+return_filers,2017-18,FY,Trust (AOP),223251,itd_timeseries,13
+return_filers,2018-19,FY,Trust (AOP),244624,itd_timeseries,13
+return_filers,2019-20,FY,Trust (AOP),241893,itd_timeseries,13
+return_filers,2020-21,FY,Trust (AOP),263856,itd_timeseries,13
+return_filers,2021-22,FY,Trust (AOP),271117,itd_timeseries,13
+return_filers,2022-23,FY,Trust (AOP),274213,itd_timeseries,13
+return_filers,2023-24,FY,Trust (AOP),290665,itd_timeseries,13
+return_filers,2024-25,FY,Trust (AOP),303408,itd_timeseries,13
+return_filers,2013-14,FY,Other AOP/BOI,88597,itd_timeseries,13
+return_filers,2014-15,FY,Other AOP/BOI,92018,itd_timeseries,13
+return_filers,2015-16,FY,Other AOP/BOI,110778,itd_timeseries,13
+return_filers,2016-17,FY,Other AOP/BOI,126723,itd_timeseries,13
+return_filers,2017-18,FY,Other AOP/BOI,160456,itd_timeseries,13
+return_filers,2018-19,FY,Other AOP/BOI,183270,itd_timeseries,13
+return_filers,2019-20,FY,Other AOP/BOI,184360,itd_timeseries,13
+return_filers,2020-21,FY,Other AOP/BOI,224358,itd_timeseries,13
+return_filers,2021-22,FY,Other AOP/BOI,240167,itd_timeseries,13
+return_filers,2022-23,FY,Other AOP/BOI,247682,itd_timeseries,13
+return_filers,2023-24,FY,Other AOP/BOI,273672,itd_timeseries,13
+return_filers,2024-25,FY,Other AOP/BOI,303624,itd_timeseries,13
+return_filers,2013-14,FY,Local authority,2267,itd_timeseries,13
+return_filers,2014-15,FY,Local authority,2221,itd_timeseries,13
+return_filers,2015-16,FY,Local authority,2465,itd_timeseries,13
+return_filers,2016-17,FY,Local authority,2578,itd_timeseries,13
+return_filers,2017-18,FY,Local authority,2954,itd_timeseries,13
+return_filers,2018-19,FY,Local authority,3102,itd_timeseries,13
+return_filers,2019-20,FY,Local authority,2861,itd_timeseries,13
+return_filers,2020-21,FY,Local authority,3534,itd_timeseries,13
+return_filers,2021-22,FY,Local authority,3594,itd_timeseries,13
+return_filers,2022-23,FY,Local authority,3529,itd_timeseries,13
+return_filers,2023-24,FY,Local authority,3760,itd_timeseries,13
+return_filers,2024-25,FY,Local authority,4029,itd_timeseries,13
+return_filers,2013-14,FY,Artificial juridical person,7377,itd_timeseries,13
+return_filers,2014-15,FY,Artificial juridical person,7132,itd_timeseries,13
+return_filers,2015-16,FY,Artificial juridical person,7784,itd_timeseries,13
+return_filers,2016-17,FY,Artificial juridical person,8479,itd_timeseries,13
+return_filers,2017-18,FY,Artificial juridical person,9135,itd_timeseries,13
+return_filers,2018-19,FY,Artificial juridical person,9430,itd_timeseries,13
+return_filers,2019-20,FY,Artificial juridical person,8583,itd_timeseries,13
+return_filers,2020-21,FY,Artificial juridical person,9505,itd_timeseries,13
+return_filers,2021-22,FY,Artificial juridical person,8800,itd_timeseries,13
+return_filers,2022-23,FY,Artificial juridical person,9321,itd_timeseries,13
+return_filers,2023-24,FY,Artificial juridical person,9394,itd_timeseries,13
+return_filers,2024-25,FY,Artificial juridical person,9982,itd_timeseries,13
+return_filers,2013-14,FY,Others,10,itd_timeseries,13
+return_filers,2014-15,FY,Others,26,itd_timeseries,13
+return_filers,2015-16,FY,Others,41,itd_timeseries,13
+return_filers,2016-17,FY,Others,68,itd_timeseries,13
+return_filers,2017-18,FY,Others,157,itd_timeseries,13
+return_filers,2018-19,FY,Others,273,itd_timeseries,13
+return_filers,2019-20,FY,Others,307,itd_timeseries,13
+return_filers,2020-21,FY,Others,396,itd_timeseries,13
+return_filers,2021-22,FY,Others,418,itd_timeseries,13
+return_filers,2022-23,FY,Others,435,itd_timeseries,13
+return_filers,2023-24,FY,Others,556,itd_timeseries,13
+return_filers,2024-25,FY,Others,705,itd_timeseries,13
+return_filers,2013-14,FY,Total,33147159,itd_timeseries,13
+return_filers,2014-15,FY,Total,35102185,itd_timeseries,13
+return_filers,2015-16,FY,Total,39056782,itd_timeseries,13
+return_filers,2016-17,FY,Total,44706909,itd_timeseries,13
+return_filers,2017-18,FY,Total,54507997,itd_timeseries,13
+return_filers,2018-19,FY,Total,63318586,itd_timeseries,13
+return_filers,2019-20,FY,Total,64865888,itd_timeseries,13
+return_filers,2020-21,FY,Total,67208614,itd_timeseries,13
+return_filers,2021-22,FY,Total,69635446,itd_timeseries,13
+return_filers,2022-23,FY,Total,74010269,itd_timeseries,13
+return_filers,2023-24,FY,Total,80903315,itd_timeseries,13
+return_filers,2024-25,FY,Total,85634289,itd_timeseries,13
+taxpayers,2013-14,AY,Individual,49576555,itd_timeseries,14
+taxpayers,2014-15,AY,Individual,53805146,itd_timeseries,14
+taxpayers,2015-16,AY,Individual,57970144,itd_timeseries,14
+taxpayers,2016-17,AY,Individual,65555912,itd_timeseries,14
+taxpayers,2017-18,AY,Individual,70445510,itd_timeseries,14
+taxpayers,2018-19,AY,Individual,80445511,itd_timeseries,14
+taxpayers,2019-20,AY,Individual,85561788,itd_timeseries,14
+taxpayers,2020-21,AY,Individual,77990888,itd_timeseries,14
+taxpayers,2021-22,AY,Individual,82504957,itd_timeseries,14
+taxpayers,2022-23,AY,Individual,89089795,itd_timeseries,14
+taxpayers,2023-24,AY,Individual,99175656,itd_timeseries,14
+taxpayers,2024-25,AY,Individual,116136768,itd_timeseries,14
+taxpayers,2013-14,AY,Huf,960004,itd_timeseries,14
+taxpayers,2014-15,AY,Huf,999401,itd_timeseries,14
+taxpayers,2015-16,AY,Huf,1055205,itd_timeseries,14
+taxpayers,2016-17,AY,Huf,1119899,itd_timeseries,14
+taxpayers,2017-18,AY,Huf,1135677,itd_timeseries,14
+taxpayers,2018-19,AY,Huf,1187180,itd_timeseries,14
+taxpayers,2019-20,AY,Huf,1220604,itd_timeseries,14
+taxpayers,2020-21,AY,Huf,1217892,itd_timeseries,14
+taxpayers,2021-22,AY,Huf,1270730,itd_timeseries,14
+taxpayers,2022-23,AY,Huf,1289935,itd_timeseries,14
+taxpayers,2023-24,AY,Huf,1332135,itd_timeseries,14
+taxpayers,2024-25,AY,Huf,1376723,itd_timeseries,14
+taxpayers,2013-14,AY,Firm,1035688,itd_timeseries,14
+taxpayers,2014-15,AY,Firm,1083515,itd_timeseries,14
+taxpayers,2015-16,AY,Firm,1156136,itd_timeseries,14
+taxpayers,2016-17,AY,Firm,1250519,itd_timeseries,14
+taxpayers,2017-18,AY,Firm,1312488,itd_timeseries,14
+taxpayers,2018-19,AY,Firm,1425375,itd_timeseries,14
+taxpayers,2019-20,AY,Firm,1483319,itd_timeseries,14
+taxpayers,2020-21,AY,Firm,1500260,itd_timeseries,14
+taxpayers,2021-22,AY,Firm,1559327,itd_timeseries,14
+taxpayers,2022-23,AY,Firm,1631592,itd_timeseries,14
+taxpayers,2023-24,AY,Firm,1722629,itd_timeseries,14
+taxpayers,2024-25,AY,Firm,1806205,itd_timeseries,14
+taxpayers,2013-14,AY,Company,702828,itd_timeseries,14
+taxpayers,2014-15,AY,Company,746800,itd_timeseries,14
+taxpayers,2015-16,AY,Company,768206,itd_timeseries,14
+taxpayers,2016-17,AY,Company,810617,itd_timeseries,14
+taxpayers,2017-18,AY,Company,837597,itd_timeseries,14
+taxpayers,2018-19,AY,Company,886889,itd_timeseries,14
+taxpayers,2019-20,AY,Company,928333,itd_timeseries,14
+taxpayers,2020-21,AY,Company,961144,itd_timeseries,14
+taxpayers,2021-22,AY,Company,1014535,itd_timeseries,14
+taxpayers,2022-23,AY,Company,1077312,itd_timeseries,14
+taxpayers,2023-24,AY,Company,1136751,itd_timeseries,14
+taxpayers,2024-25,AY,Company,1197412,itd_timeseries,14
+taxpayers,2013-14,AY,Trust (AOP),205758,itd_timeseries,14
+taxpayers,2014-15,AY,Trust (AOP),217092,itd_timeseries,14
+taxpayers,2015-16,AY,Trust (AOP),231781,itd_timeseries,14
+taxpayers,2016-17,AY,Trust (AOP),253070,itd_timeseries,14
+taxpayers,2017-18,AY,Trust (AOP),261531,itd_timeseries,14
+taxpayers,2018-19,AY,Trust (AOP),284578,itd_timeseries,14
+taxpayers,2019-20,AY,Trust (AOP),303708,itd_timeseries,14
+taxpayers,2020-21,AY,Trust (AOP),293355,itd_timeseries,14
+taxpayers,2021-22,AY,Trust (AOP),301893,itd_timeseries,14
+taxpayers,2022-23,AY,Trust (AOP),305023,itd_timeseries,14
+taxpayers,2023-24,AY,Trust (AOP),323899,itd_timeseries,14
+taxpayers,2024-25,AY,Trust (AOP),340401,itd_timeseries,14
+taxpayers,2013-14,AY,Other AOP/BOI,147353,itd_timeseries,14
+taxpayers,2014-15,AY,Other AOP/BOI,166626,itd_timeseries,14
+taxpayers,2015-16,AY,Other AOP/BOI,187754,itd_timeseries,14
+taxpayers,2016-17,AY,Other AOP/BOI,214375,itd_timeseries,14
+taxpayers,2017-18,AY,Other AOP/BOI,234845,itd_timeseries,14
+taxpayers,2018-19,AY,Other AOP/BOI,267107,itd_timeseries,14
+taxpayers,2019-20,AY,Other AOP/BOI,302888,itd_timeseries,14
+taxpayers,2020-21,AY,Other AOP/BOI,294085,itd_timeseries,14
+taxpayers,2021-22,AY,Other AOP/BOI,333547,itd_timeseries,14
+taxpayers,2022-23,AY,Other AOP/BOI,355022,itd_timeseries,14
+taxpayers,2023-24,AY,Other AOP/BOI,392413,itd_timeseries,14
+taxpayers,2024-25,AY,Other AOP/BOI,437646,itd_timeseries,14
+taxpayers,2013-14,AY,Local authority,5916,itd_timeseries,14
+taxpayers,2014-15,AY,Local authority,7118,itd_timeseries,14
+taxpayers,2015-16,AY,Local authority,7533,itd_timeseries,14
+taxpayers,2016-17,AY,Local authority,8358,itd_timeseries,14
+taxpayers,2017-18,AY,Local authority,9096,itd_timeseries,14
+taxpayers,2018-19,AY,Local authority,10185,itd_timeseries,14
+taxpayers,2019-20,AY,Local authority,11241,itd_timeseries,14
+taxpayers,2020-21,AY,Local authority,10787,itd_timeseries,14
+taxpayers,2021-22,AY,Local authority,11534,itd_timeseries,14
+taxpayers,2022-23,AY,Local authority,12188,itd_timeseries,14
+taxpayers,2023-24,AY,Local authority,13043,itd_timeseries,14
+taxpayers,2024-25,AY,Local authority,13580,itd_timeseries,14
+taxpayers,2013-14,AY,Artificial juridical person,10211,itd_timeseries,14
+taxpayers,2014-15,AY,Artificial juridical person,10556,itd_timeseries,14
+taxpayers,2015-16,AY,Artificial juridical person,11098,itd_timeseries,14
+taxpayers,2016-17,AY,Artificial juridical person,11702,itd_timeseries,14
+taxpayers,2017-18,AY,Artificial juridical person,11506,itd_timeseries,14
+taxpayers,2018-19,AY,Artificial juridical person,12106,itd_timeseries,14
+taxpayers,2019-20,AY,Artificial juridical person,12078,itd_timeseries,14
+taxpayers,2020-21,AY,Artificial juridical person,11649,itd_timeseries,14
+taxpayers,2021-22,AY,Artificial juridical person,11508,itd_timeseries,14
+taxpayers,2022-23,AY,Artificial juridical person,11968,itd_timeseries,14
+taxpayers,2023-24,AY,Artificial juridical person,12105,itd_timeseries,14
+taxpayers,2024-25,AY,Artificial juridical person,12791,itd_timeseries,14
+taxpayers,2013-14,AY,Others,183,itd_timeseries,14
+taxpayers,2014-15,AY,Others,334,itd_timeseries,14
+taxpayers,2015-16,AY,Others,485,itd_timeseries,14
+taxpayers,2016-17,AY,Others,747,itd_timeseries,14
+taxpayers,2017-18,AY,Others,1308,itd_timeseries,14
+taxpayers,2018-19,AY,Others,2556,itd_timeseries,14
+taxpayers,2019-20,AY,Others,3461,itd_timeseries,14
+taxpayers,2020-21,AY,Others,3347,itd_timeseries,14
+taxpayers,2021-22,AY,Others,3895,itd_timeseries,14
+taxpayers,2022-23,AY,Others,4034,itd_timeseries,14
+taxpayers,2023-24,AY,Others,5216,itd_timeseries,14
+taxpayers,2024-25,AY,Others,5983,itd_timeseries,14
+taxpayers,2013-14,AY,Total,52644496,itd_timeseries,14
+taxpayers,2014-15,AY,Total,57036588,itd_timeseries,14
+taxpayers,2015-16,AY,Total,61388342,itd_timeseries,14
+taxpayers,2016-17,AY,Total,69225199,itd_timeseries,14
+taxpayers,2017-18,AY,Total,74249558,itd_timeseries,14
+taxpayers,2018-19,AY,Total,84521487,itd_timeseries,14
+taxpayers,2019-20,AY,Total,89827420,itd_timeseries,14
+taxpayers,2020-21,AY,Total,82283407,itd_timeseries,14
+taxpayers,2021-22,AY,Total,87011926,itd_timeseries,14
+taxpayers,2022-23,AY,Total,93776869,itd_timeseries,14
+taxpayers,2023-24,AY,Total,104113847,itd_timeseries,14
+taxpayers,2024-25,AY,Total,121327509,itd_timeseries,14

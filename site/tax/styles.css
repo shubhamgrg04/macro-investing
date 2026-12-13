@@ -1,0 +1,95 @@
+/* Tax map: what the shared stylesheet does not already cover. */
+
+/* What the data says */
+.reads { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; counter-reset: read; }
+@container (max-width: 760px) { .reads { grid-template-columns: minmax(0, 1fr); } }
+.reads li { counter-increment: read; }
+.reads button { all: unset; box-sizing: border-box; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 2px 8px; width: 100%; height: 100%;
+  padding: 12px 14px; border: 1px solid var(--rule); border-radius: 8px; cursor: pointer; }
+.reads button::before { content: counter(read); grid-row: span 2; font: 600 15px/1.35 var(--display); color: var(--muted); }
+.reads button:hover { border-color: var(--ink-2); background: var(--rule-soft); }
+.reads button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.reads strong { font: 600 15px/1.35 var(--display); letter-spacing: -0.005em; }
+.reads span { color: var(--ink-2); font-size: 13px; line-height: 1.5; }
+
+/* Tiles: proportional figures for standalone numbers */
+.tiles dd { font-variant-numeric: proportional-nums; }
+
+/* Row lists: a name, a bar on its own track, then figures */
+.rows { display: grid; gap: 2px; }
+.srow { display: grid; grid-template-columns: var(--cols); gap: 12px; align-items: center; padding: 5px 8px; margin: 0 -8px; border-radius: 6px;
+  font-size: 13px; width: calc(100% + 16px); background: none; border: 0; text-align: left; color: inherit; }
+button.srow { cursor: pointer; }
+.srow:hover { background: var(--rule-soft); }
+.srow.is-focus { box-shadow: inset 3px 0 0 var(--accent); font-weight: 600; }
+.srow .v { text-align: right; white-space: nowrap; }
+.srow .n { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.srow.head { color: var(--muted); font-size: 11px; padding-top: 0; padding-bottom: 4px; }
+.srow.head:hover { background: none; }
+.srow.dim { color: var(--ink-2); }
+.srow.sum { border-top: 1px solid var(--rule); border-radius: 0; margin-top: 4px; padding-top: 9px; color: var(--ink-2); }
+.bars { position: relative; height: 16px; }
+.bars .b { position: absolute; left: 0; height: 8px; top: 4px; border-radius: 0 4px 4px 0; min-width: 1px; }
+.bars.two .b:nth-child(1) { top: 1px; height: 6px; }
+.bars.two .b:nth-child(2) { top: 9px; height: 6px; }
+.bars.bg { background: var(--rule-soft); border-radius: 4px; }
+.bars.bg .b { top: 0; height: 16px; border-radius: 4px; }
+.bars .tick { position: absolute; top: 0; width: 2px; height: 16px; margin-left: -1px; background: var(--ink); border-radius: 1px; box-shadow: 0 0 0 1px var(--surface); }
+.bars .ref { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 1.5px dashed var(--ink-2); }
+.ref-key { color: var(--ink-2); font-size: 12px; margin: 2px 0 6px; }
+
+/* Budget meters: the track is the year's budget */
+.meter { position: relative; height: 16px; background: var(--rule-soft); border-radius: 4px; }
+.meter .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; }
+.meter .tick { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--ink); box-shadow: 0 0 0 1px var(--surface); border-radius: 1px; }
+
+/* Legends: the key mirrors the mark */
+.legend .k { display: inline-block; vertical-align: middle; margin-right: 6px; }
+.legend .k.line { width: 14px; height: 0; border-top: 2px solid; border-radius: 1px; }
+.legend .k.dash { width: 16px; height: 0; border-top: 1.5px dashed; }
+.legend .k.box { width: 10px; height: 10px; border-radius: 2px; }
+.legend .k.tick { width: 2px; height: 12px; background: var(--ink); border-radius: 1px; }
+
+/* Chart marks */
+.ref-line { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.chart .ref-label, .chart .cap-label { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.chart .ref-label { fill: var(--ink-2); font-size: 11px; }
+.chart .fy-label { fill: var(--muted); font-size: 11px; }
+.chart .cap-label { fill: var(--ink-2); font-size: 11px; }
+.hitband { fill: var(--ink); opacity: 0; cursor: default; }
+.hitband:hover, .hitband:focus { opacity: .06; outline: none; }
+.chart svg:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+/* Tooltip rows key their series with a short stroke */
+.tip .row i.ln { width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; }
+.tip .row i.bx { width: 8px; height: 8px; border-radius: 2px; }
+.tip .sub { opacity: .75; margin-top: 4px; max-width: 260px; }
+
+/* Table view: every chart's numbers, without hovering */
+.tv { margin-top: 8px; font-size: 13px; }
+.tv summary { cursor: pointer; color: var(--ink-2); font-size: 12px; display: inline-block; padding: 2px 0; }
+.tv summary:hover { color: var(--ink); }
+.tv[open] summary { margin-bottom: 6px; }
+.tv .table-scroll { max-height: 420px; overflow: auto; }
+.tv .grid th, .tv .grid td { padding: 4px 7px; }
+
+#sec-detail-fig .table-scroll { max-height: 460px; overflow: auto; }
+#sec-detail .l { white-space: normal; min-width: 220px; max-width: 420px; }
+
+/* Sources */
+.sources { display: grid; gap: 16px; font-size: 13px; }
+.sources h3, .src-h { font: 600 14px/1.3 var(--display); margin: 0 0 6px; }
+.src-h { margin-top: 20px; }
+.sources ul, .known { margin: 0; padding-left: 18px; display: grid; gap: 4px; color: var(--ink-2); font-size: 13px; }
+.sources a { color: var(--ink); text-underline-offset: 3px; }
+.sources .dates { display: flex; flex-wrap: wrap; gap: 4px 10px; list-style: none; padding: 0; }
+.sources .copy { color: var(--muted); }
+
+@media (max-width: 640px) {
+  .srow { gap: 8px; grid-template-columns: var(--cols-s, var(--cols)); }
+  .srow .hide-s { display: none; }
+}
+
+/* Column heads may wrap rather than run past the row */
+.srow.head { align-items: end; }
+.srow.head span { white-space: normal; line-height: 1.25; }

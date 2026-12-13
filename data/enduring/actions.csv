@@ -1,0 +1,850 @@
+date,key,factor,subject
+2015-01-05,GODREJIND,1.0008,Bonus 1 : 1250
+2015-01-05,MINDACORP,10,Bonus 1:1 / Face Value Split From Rs 10/- Per Share To Rs 2/- Per Share
+2015-01-06,HATHWAY,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-01-08,BERGEPAINT,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2015-01-21,RSSOFTWARE,2,Interim Dividend - Rs 1.50/- Per Share / Face Value Split - From Rs 10/- Per Share To Rs 5/- Per Share (Purpose Revised)
+2015-01-22,BANKBARODA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-01-22,CORPBANK,5,Face Valus Split (Sub-Division) - From Rs 10/- Per To Rs 2/- Per Share
+2015-01-23,TATACOFFEE,10,Face Value Split (Sub-Division): From Rs 10/- Per Share To Re 1/- Per Share
+2015-02-02,POLYMED,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2015-02-12,FCL,2,Bonus 1:1
+2015-02-27,HIKAL,5,Face Value Split (Sub-Division): From Rs 10/- Per Share To Rs 2/- Per Share
+2015-03-10,PERSISTENT,2,Bonus 1 : 1
+2015-03-16,MOHOTAIND,1.1667,Bonus 1:6
+2015-03-19,HCLTECH,2,Bonus 1 : 1
+2015-03-19,TECHM,4,Bonus 1:1 / Face Value Split - From Rs 10/- Per Share To Rs 5/- Per Share
+2015-03-20,AJANTPHARM,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2015-03-24,AARTIDRUGS,2,Bonus 1:1
+2015-03-26,KANSAINER,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2015-03-26,WABAG,2,Bonus 1 : 1
+2015-03-30,KSERASERA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2015-04-09,MENONBE,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2015-04-16,INSECTICID,1.5,Bonus 1:2
+2015-04-16,PITTIENG,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2015-04-23,TITAGARH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-05-28,VIVIDHA,11,Bonus 10:1
+2015-06-11,FCL,5,Face Valus Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-06-15,INFY,2,Annual General Meeting/ Dividend - Rs 29.50/- Per Share And Bonus 1:1
+2015-06-18,CMAHENDRA,2,Bonus 1:1
+2015-06-25,JMTAUTOLTD,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-06-25,SRSLTD,2,Bonus 1:1
+2015-07-01,RELAXO,2,Bonus 1:1
+2015-07-08,FEDERALBNK,2,Bonus 1:1
+2015-07-08,KOTAKBANK,2,Bonus 1: 1
+2015-07-15,MAITHANALL,2,Bonus 1:1
+2015-07-20,AUROPHARMA,2,Bonus 1:1
+2015-07-28,MBLINFRA,2,Bonus 1:1
+2015-08-17,SIGNET,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 1/- Per Share
+2015-08-21,CEMPRO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2015-09-09,DHFL,2,Bonus 1:1
+2015-09-14,BEL,3,Bonus 2:1
+2015-09-16,AEGISLOG,10,Face Value Split From Rs 10 To Rs 1
+2015-09-23,ALANKIT,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-09-23,APCOTEXIND,2,Bonus 1:1
+2015-09-23,COLPAL,2,Bonus 1:1
+2015-09-23,DIVISLAB,2,Bonus 1:1
+2015-10-06,ZYDUSLIFE,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2015-10-07,BATAINDIA,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2015-10-08,SHIVAMAUTO,2,Bonus 1: 1
+2015-10-15,LAMBODHARA,2,Face Value Split From Rs 10 To Rs 5
+2015-10-21,RUBYMILLS,2,Bonus 1:1
+2015-10-29,SARLAPOLY,10,Face Value Split From Rs 10 To Re 1 (Record Date Revised)
+2015-11-06,SHILPAMED,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2015-11-26,AVANTIFEED,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-11-26,NATCOPHARM,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-12-03,JAMNAAUTO,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2015-12-10,JKIL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2015-12-17,ECLERX,1.3333,Bonus 1:3
+2015-12-17,SMSPHARMA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2015-12-21,INDTERRAIN,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2015-12-21,VENKEYS,1.5,Bonus 1:2
+2015-12-22,MARICO,2,Bonus 1:1
+2015-12-30,ALLCARGO,2,Bonus 1:1
+2016-01-05,KOTHARIPRO,1.5,Bonus 1:2
+2016-01-06,GREENPLY,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2016-02-17,MOLDTKPAC,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2016-03-03,PRAKASHSTL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2016-03-09,MINDTREE,2,Bonus 1:1
+2016-03-14,RAMASTEEL,10,Bonus 4:1/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2016-03-15,CROMPGREAV,3.5295,"Price adjustment: one-day fall of 72% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2016-03-16,VEEDOL,4,Bonus 1:1/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2016-03-21,PRECWIRE,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2016-03-21,WELSPUNLIV,10,Interim Div - Rs 6/- Per Share + Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2016-03-30,VIVIDHA,1.3333,Bonus 1:3
+2016-04-06,VIVIMEDLAB,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2016-05-02,DISHMAN,2,Bonus 1:1
+2016-05-30,GMBREW,1.25,Bonus 1:4
+2016-06-02,NBCC,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2016-06-06,LUXIND,5,Face Value Split From Rs 10 To Rs 2
+2016-06-23,PINCON,2,Bonus 1:1
+2016-07-01,ITC,1.5,Bonus 1:2
+2016-07-13,BPCL,2,Bonus 1:1
+2016-07-13,HATSUN,1.4,Bonus 2:5
+2016-07-13,SOLARINDS,5,Split or bonus inferred from a one-day price change of 1:5 (not on NSE's corporate-action list)
+2016-07-14,GANESHHOU,1.5,Bonus 1:2
+2016-07-14,GRINDWELL,2,Bonus 1:1
+2016-07-15,BERGEPAINT,1.4,Bonus 2:5
+2016-08-11,KTIL,2.08,Bonus 1:25/ Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2016-08-12,PNCINFRA,5,Face Value Split From Rs 10 To Rs 2
+2016-08-24,PILITA,4,Face Value Split (Sub-Division) - From Rs 4/- Per Share To Re 1/- Per Share
+2016-08-26,PFC,2,Bonus 1:1
+2016-08-30,MENONBE,1.2,Bonus 1:5
+2016-08-30,VGUARD,10,Face Value Split From Rs 10 To Re 1
+2016-09-01,NAVA,2,Bonus 1:1
+2016-09-06,TECHNO,2,Bonus 1:1
+2016-09-08,BAJFINANCE,10,Bonus 1:1/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2016-09-12,TRENT,10,Face Value Split From Rs 10 To Re 1
+2016-09-12,UNOMINDA,5,Face Value Split From Rs 10 To Rs 2
+2016-09-14,HINDPETRO,3,Bonus 2:1
+2016-09-14,SYMPHONY,2,Bonus 1:1
+2016-09-21,JMTAUTOLTD,2,Face Value Split From Rs 2 To Re 1
+2016-09-28,RECLTD,2,Bonus 1:1
+2016-10-04,KAJARIACER,2,Face Value Split From Rs 2 To Re 1
+2016-10-06,GRASIM,5,Face Value Split From Rs 10 To Re 2
+2016-10-10,SECURKLOUD,2.6667,Bonus 1:3/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2016-10-13,SHAH,10,Face Value Split From Rs 10 To Re 1
+2016-10-18,IOC,2,Bonus 1:1
+2016-10-19,ALANKIT,2,Bonus 1:1
+2016-10-19,CAPLIPOINT,5,Split or bonus inferred from a one-day price change of 1:5 (not on NSE's corporate-action list)
+2016-11-17,KARURVYSYA,5,Split or bonus inferred from a one-day price change of 1:5 (not on NSE's corporate-action list)
+2016-11-23,CGCL,4.7648,"Price adjustment: one-day fall of 79% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2016-11-29,KPRMILL,1.8727,"Price adjustment: one-day fall of 47% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2016-12-01,SUNILHITEC,20,Bonus 1:1/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2016-12-09,INDIANHUME,2,Bonus 1:1
+2016-12-15,ONGC,1.5,Bonus 1: 2
+2016-12-26,BALMLAWRIE,4,Bonus 3:1
+2016-12-30,ENGINERSIN,2,Bonus 1:1
+2017-01-04,JSWSTEEL,10,Split or bonus inferred from a one-day price change of 1:10 (not on NSE's corporate-action list)
+2017-01-10,GATECH,1.25,Bonus 1:4
+2017-01-12,OIL,1.3333,Bonus 1:3
+2017-02-07,DAAWAT,9.2732,"Price adjustment: one-day fall of 89% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2017-02-10,GAYAPROJ,5,Face Value Split From Rs 10/- Per Share To Rs 2/- Per Share
+2017-02-14,ORBTEXP,2,Bonus 1:1/Interim Dividend Rs 2/- Per Share (Purpose Revised)
+2017-02-16,COMPINFO,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-02-17,NBCC,1.5,Bonus 1:2
+2017-03-09,GAIL,1.3333,Bonus 1:3
+2017-03-15,ABMINTLTD,6,Bonus 5:1
+2017-03-15,VGUARD,1.4,Bonus 2:5
+2017-03-16,BEL,10,Face Value Split From Rs 10/- Per Share To Re 1/- Per Share
+2017-03-24,POLYMED,2,Bonus 1:1
+2017-04-05,CONCOR,1.25,Bonus 1:4
+2017-04-26,BLS,10,Face Value Split From Rs 10/- Per Share To Re 1/- Per Share
+2017-05-04,BEARDSELL,6,Bonus 1:5/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-05-25,ADVENZYMES,5,Face Value Split From Rs 10/- Per Share To Rs 2/- Per Share
+2017-05-25,HINDCOMPOS,3,Bonus 1:2/Face Value Split (Sub-Division) From Rs 10 Per Share To Rs 5 Per Share
+2017-06-12,MUTHOOTCAP,1.1,Bonus 1:10
+2017-06-13,WIPRO,2,Bonus 1:1
+2017-06-15,BIOCON,3,Bonus 2:1
+2017-06-20,ICICIBANK,1.1,Annual General Meeting/Dividend - Rs 2.50 Per Share/Bonus 1:10 (Revised)
+2017-06-22,ARCOTECH,5,Face Value Split From Rs 10/- Per Share To Rs 2/- Per Share
+2017-06-22,GODREJCP,2,Bonus 1:1
+2017-06-22,KITEX,1.4,Bonus 2:5
+2017-07-03,PETRONET,2,Bonus 1:1
+2017-07-03,PLASTIBLEN,2,Bonus 1:1
+2017-07-03,SANWARIA,2,Bonus 1:1
+2017-07-05,MOTHERSON,1.5,Bonus 1:2
+2017-07-06,PCJEWELLER,2,Bonus 1:1
+2017-07-10,MAANALU,2,Bonus 1:1
+2017-07-10,MHRIL,1.5,Bonus 1:2
+2017-07-11,HINDPETRO,1.5,Bonus 1:2/ Dividend - Rs 1.10 Per Share
+2017-07-11,MUNJALAU,2,Bonus 1:1
+2017-07-12,AURUS,1.4,Bonus 2:5
+2017-07-13,BPCL,1.5,Bonus 1:2
+2017-07-13,CUB,1.1,Bonus 1:10
+2017-07-13,GPTINFRA,2,Bonus 1:1
+2017-07-13,LT,1.5,Bonus 1:2
+2017-07-19,NAVINFLUOR,5,Face Value Split From Rs 10/- Per Share To Rs 2/- Per Share
+2017-07-25,SUNTECK,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Rs 1/- Per Share
+2017-08-01,JAYAGROGN,2,Bonus 1:1
+2017-08-03,CORALFINAC,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-08-04,VIJIFIN,1.1,Bonus 1:10
+2017-08-10,DWARKESH,10,Annual General Meeting/Dividend - Rs 10 Per Share/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share (Purpose Revised)
+2017-08-31,CCAVENUE,10,Annual General Meeting/Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2017-08-31,DOLLAR,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-09-07,RELIANCE,2,Bonus 1:1
+2017-09-11,DECCANCE,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2017-09-15,NESCO,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-09-18,TATAELXSI,2,Bonus 1:1
+2017-09-21,YESBANK,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-09-26,SUTLEJTEX,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2017-09-27,MANPASAND,2,Bonus 1:1
+2017-09-27,MOIL,2,Bonus 1:1
+2017-09-28,BEL,1.1,Bonus 1:10
+2017-09-28,BHARATFORG,2,Bonus 1:1
+2017-09-28,BHEL,1.5,Bonus 1:2
+2017-09-28,TARIL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2017-10-03,PANAMAPET,1.5,Bonus 1:2
+2017-10-05,JAMNAAUTO,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2017-10-10,HERITGFOOD,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2017-10-12,CANFINHOME,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-10-18,POKARNA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-10-25,SIYSIL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-10-30,ATLASCYCLE,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2017-11-01,INFINITE,1.0385,Bonus 1:26
+2017-11-09,IGL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2017-12-07,NBIFIN,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2017-12-21,BALKRISIND,2,Bonus 1:1
+2017-12-21,CASTROLIND,2,Bonus 1:1
+2017-12-21,M&M,2,Bonus 1:1
+2017-12-21,VAKRANGEE,2,Bonus 1:1
+2017-12-26,JINDWORLD,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2018-01-11,BILENERGY,2,Bonus 1:1
+2018-01-23,LANDSMILL,3,Bonus 2:1
+2018-03-15,IOC,2,Bonus 1:1
+2018-03-21,INDNIPPON,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2018-03-22,LAOPALA,2,Bonus 1:1
+2018-03-27,GAIL,1.3333,Bonus 1:3
+2018-03-27,KELLTONTEC,2,Bonus 1:1
+2018-03-27,OIL,1.5,Bonus 1:2
+2018-04-05,MARATHON,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2018-04-13,AMRUTANJAN,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2018-04-19,PCBL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-04-25,NBCC,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2018-05-03,MMTC,1.5,Bonus 1:2
+2018-05-21,GMBREW,1.25,Bonus 1:4
+2018-05-31,TCS,2,Bonus 1:1 /Dividend- Rs 29 Per Share
+2018-06-06,GRUH,2,Bonus 1:1
+2018-06-07,LUMAXTECH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-06-14,LGBBROSLTD,2,Bonus 1:1
+2018-06-15,UNITDSPR,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-06-20,EPL,2,Bonus 1:1
+2018-06-21,EMAMILTD,2,Bonus 1:1/Dividend- Rs 7 Per Share
+2018-06-21,JUBLFOOD,2,Bonus 1:1
+2018-06-22,HIKAL,1.5,Bonus 1:2
+2018-06-25,UNIPLY,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-06-26,AVANTIFEED,3,Bonus 1:2/Face Value Split (Sub-Division) From Rs 2/- Per Share To Re 1/- Per Share
+2018-06-26,CONCOR,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2018-06-27,FILATEX,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-06-27,NIACL,2,Bonus 1:1/ Dividend- Rs 5 Per Share
+2018-06-28,JYOTHYLAB,2,Bonus 1:1
+2018-07-10,CUB,1.1,Bonus 1:10
+2018-07-11,UNOMINDA,3,Bonus 2:1/Dividend- Rs 1.60 Per Share
+2018-07-12,ASHOKA,1.5,Bonus 1:2
+2018-07-12,GICRE,2,Bonus 1:1/Dividend- Rs 13.5 Per Share
+2018-07-18,MMFL,2,Bonus 1:1
+2018-08-02,BORORENEW,4,Bonus 3:1
+2018-08-02,SUMEETINDS,1.25,Bonus 1:4
+2018-08-07,GALLISPAT,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2018-08-08,WHEELS,2,Bonus 1:1
+2018-08-14,KARURVYSYA,1.1,Bonus 1:10
+2018-08-14,TIRUMALCHM,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2018-09-04,INFY,2,Bonus 1:1
+2018-09-07,ZENSARTECH,5,Face Value Split (Sub-Division) - From Rs 10 /- Per Share To Rs 2/- Per Share
+2018-09-11,GLAXO,2,Bonus 1:1
+2018-09-12,GODREJCP,1.5,Bonus 1:2
+2018-09-27,IGARASHI,1.1238,Bonus 25:202
+2018-10-04,JMCPROJECT,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-10-11,CUPID,1.2,Bonus 1:5
+2018-10-12,APOLSINHOT,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2018-10-19,IEX,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2018-10-25,DAMODARIND,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2018-10-30,MOTHERSON,1.5,Bonus 1:2
+2018-10-31,JINDWORLD,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2018-11-01,DFMFOODS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2018-11-12,SAKUMA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2018-11-29,BRITANNIA,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2019-01-15,GUJENERGY,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2019-01-24,KPIT,1.6801,"Price adjustment: one-day fall of 40% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2019-02-04,CONCOR,1.25,Bonus 1:4
+2019-02-04,RPOWER,1.5,Split or bonus inferred from a one-day price change of 1:1.5 (not on NSE's corporate-action list)
+2019-02-20,RADIOCITY,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2019-03-06,WIPRO,1.3333,Bonus 1:3
+2019-03-19,NTPC,1.2,Bonus 1:5
+2019-03-29,IDEA,1.589,"Price adjustment: one-day fall of 37% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2019-05-14,JMA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2019-05-15,TTKPRESTIG,1.2,Bonus 1:5
+2019-05-30,IIFL,2.0925,"Price adjustment: one-day fall of 52% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2019-06-11,SYNGENE,2,Bonus 1:1
+2019-06-12,BIOCON,2,Bonus 1:1
+2019-06-14,CHOLAFIN,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2019-06-26,RELAXO,2,Bonus 1:1
+2019-06-27,AVADHSUGAR,2,Bonus 1:1
+2019-06-27,MAGADSUGAR,1.4,Bonus 4:10
+2019-07-02,UPL,1.5,Bonus 1:2
+2019-07-04,APCOTEXIND,2.5,Face Value Split (Sub-Division) - From Rs 5 Per Share To Rs 2 Per Share
+2019-07-09,GAIL,2,Bonus 1:1
+2019-07-17,BHAGERIA,2,Bonus 1:1
+2019-07-25,VBL,1.5,Bonus 1:2
+2019-08-08,RITES,1.25,Bonus  1:4
+2019-08-19,SESHAPAPER,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2019-08-22,SWELECTES,1.5,Bonus 1:2
+2019-08-28,BRIGADE,1.5,Bonus 1:2
+2019-09-16,ASTRAL,1.25,Bonus 1:4
+2019-09-19,HDFCBANK,2,Face Value Split (Sub-Division) - From Rs 2 Per Share To Rs 1 Per Share
+2019-09-27,AARTIIND,2,Bonus 1:1
+2019-09-30,IBULHSGFIN,1.5,Split or bonus inferred from a one-day price change of 1:1.5 (not on NSE's corporate-action list)
+2019-10-11,CENTURYTEX,2.2399,"Price adjustment: one-day fall of 55% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2019-10-15,SATIA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2019-10-25,IMPAL,1.5,Bonus 1:2
+2019-12-05,HCLTECH,2,Bonus 1:1
+2019-12-13,TRIDENT,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 1/- Per Share
+2019-12-26,BALMLAWRIE,1.5,Bonus 1:2
+2020-01-15,SIS,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2020-02-05,VINATIORGA,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Rs 1/- Per Share
+2020-03-04,TATACHEM,2.3002,"Price adjustment: one-day fall of 57% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2020-03-06,YESBANK,2.2786,"Price adjustment: one-day fall of 56% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2020-03-12,RADIOCITY,1.25,Bonus 1:4
+2020-03-17,KTKBANK,1.1,Bonus 1:10
+2020-04-03,IRCON,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2020-06-19,MOTOGENFIN,2,Face Value Split (Sub-Division) - From Rs 10 Per Share To Rs 5  Per Share
+2020-07-02,DHARAN,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2020-07-14,KUANTUM,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2020-08-24,EICHERMOT,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2020-09-24,ELGIEQUIP,2,Bonus 1:1
+2020-09-25,COHANCE,2,Bonus 1:1
+2020-09-29,LAURUSLABS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2020-09-30,AARTIDRUGS,4,Bonus 3:1
+2020-10-01,GAEL,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2020-10-05,SAGARDEEP,1.5,Bonus 1:2
+2020-10-08,SHRENIK,6,Bonus 2:1;  Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2020-10-13,MAHESHWARI,2,Bonus 1:1
+2020-10-15,SDBL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2020-12-09,HATSUN,1.3333,Bonus 1:3
+2020-12-15,APLAPOLLO,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2020-12-16,VISHAL,1.5,Bonus 1:2
+2020-12-24,VALIANTORG,2,Bonus 1:1
+2020-12-31,PILANIINVS,1.4,Bonus 2:5
+2021-02-03,KNRCON,2,Bonus 1:1
+2021-02-12,BASML,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2021-02-18,MARINE,5,Face Value Split (Sub-Division) - From Rs 10 Per Share To Rs 2 Per Share
+2021-03-18,ASTRAL,1.3333,Bonus 1:3
+2021-03-18,CCAVENUE,2,Bonus 1:1
+2021-03-18,DIXON,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-04-06,LIBAS,1.2,Bonus 1:5
+2021-04-15,FINPIPE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-04-16,SHARDAMOTR,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-05-07,VAIBHAVGBL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-05-11,ALKYLAMINE,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2021-05-20,IRCON,2,Bonus 1:1
+2021-06-07,JAYBARMARU,2,Bonus 1:1
+2021-06-10,VBL,1.5,Bonus 1:2
+2021-06-22,AARTIIND,2,Bonus 1:1
+2021-06-24,INVENTURE,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2021-07-13,SALASAR,2,Bonus 1:1
+2021-07-14,MOKSH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-07-26,VEEDOL,5,Bonus 1:1;  Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 2/- Per Share
+2021-07-29,POWERGRID,1.3333,Bonus 1:3
+2021-08-02,MAANALU,2,Bonus 1: 1
+2021-08-03,GLOBE,15,Bonus 2:1;  Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-08-05,DVL,1.5,Bonus 1:2
+2021-08-12,DHARAN,10,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share;  Bonus 4:1
+2021-08-17,SAGCEM,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-08-18,BCG,1.25,Bonus 1:4
+2021-08-18,REDINGTON,2,Bonus 1:1
+2021-08-31,MITTAL,1.1,Bonus 1:10
+2021-09-02,RAJMET,1.5,Bonus 1:2
+2021-09-08,MHRIL,1.5,Bonus 1:2
+2021-09-13,GANGAFORGE,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2021-09-14,MAHLIFE,3,Bonus 2:1
+2021-09-15,KANPRPLA,1.5,Bonus 1:2
+2021-09-16,APLAPOLLO,2,Bonus 1:1
+2021-09-16,TPLPLASTEH,2,Bonus 1:1
+2021-09-17,CESC,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2021-09-21,LIBAS,1.2,Bonus 1:5
+2021-09-23,ARTEMISMED,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2021-09-24,KPRMILL,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2021-09-30,CLEDUCATE,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2021-10-07,AFFLE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-10-07,TIRUPATIFL,8.75,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share;  Bonus 3:4
+2021-10-13,SRF,5,Bonus 4:1
+2021-10-21,VISHWARAJ,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-10-26,GPIL,4,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share;  Bonus 1:1
+2021-10-28,IRCTC,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-10-28,NIPPOBATRY,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2021-11-15,BIGBLOC,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2021-11-17,MANINFRA,1.5,Bonus 1:2
+2021-11-18,SSWL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2021-12-02,APOLLOPIPE,3,Bonus 2:1
+2021-12-03,IEX,3,Bonus 2:1
+2021-12-14,TTKPRESTIG,10,Face Value Split (Sub-Division) - From Rs 10 Per Share To Re 1 Per Share
+2021-12-16,KKCL,5,Bonus 4:1
+2021-12-22,PRECWIRE,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2021-12-23,PTL,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2021-12-30,ANDHRSUGAR,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-01-07,IMFA,2,Bonus 1:1
+2022-01-10,IPCALAB,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2022-01-18,ONEPOINT,7.5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share; Bonus 1:2
+2022-01-20,AURIGROW,2,Bonus 1:1
+2022-02-03,AAKASH,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-02-03,ESSENTIA,3,Face Value Split (Sub-Division) - From Rs 3/- Per Share To Re 1/- Per Share
+2022-02-08,SCHAEFFLER,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-02-10,GREENLAM,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2022-02-21,JBMA,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2022-02-22,HGS,2,Bonus 1:1
+2022-02-22,SBC,20,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 1:1
+2022-02-28,EASEMYTRIP,2,Bonus 1:1
+2022-03-03,SUPREMEENG,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-03-10,VISHAL,3,Bonus 2:1
+2022-03-14,CCAVENUE,2,Bonus 1:1
+2022-03-14,RKFORGE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-03-15,BCG,1.6667,Bonus 2:3
+2022-03-15,RAJRATAN,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-03-16,DRCSYSTEMS,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-03-21,BSE,3,Bonus 2:1
+2022-03-24,AURIGROW,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-03-24,NDL,3,Bonus 2:1
+2022-03-24,VTL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-03-28,GOLDIAM,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-03-30,SUULD,2,Bonus 1:1
+2022-04-11,PCBL,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2022-04-12,ARIHANTCAP,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2022-04-18,DUCON,1.1,Bonus 1:10
+2022-04-19,JUBLFOOD,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-04-26,SAREGAMA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-05-13,BBOX,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-05-13,BLS,2,Bonus 1:1
+2022-05-19,JETFREIGHT,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2022-06-06,VBL,1.5,Bonus 1:2
+2022-06-09,AUBANK,2,Bonus 1:1
+2022-06-16,COSMOFIRST,1.5,Bonus 1:2
+2022-06-24,NAZARA,2,Bonus 1:1
+2022-06-27,SALASAR,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 1/- Per Share
+2022-06-30,IOC,1.5,Bonus 1:2
+2022-06-30,PAISALO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-06-30,RATNAMANI,1.5,Bonus 1:2
+2022-07-01,XPROINDIA,1.5,Bonus 1:2
+2022-07-07,UNOMINDA,2,Bonus 1:1
+2022-07-08,TORNTPHARM,2,Bonus 1:1
+2022-07-11,GMMPFAUDLR,3,Bonus 2:1
+2022-07-12,STEELXIND,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-07-14,SONAMLTD,2,Bonus 1:1
+2022-07-19,RGL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-07-21,HNDFDS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-07-25,HARDWYN,1.5,Bonus 1:2
+2022-07-28,TATASTEEL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-08-17,RECLTD,1.3333,Bonus 1:3
+2022-08-18,MGEL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-08-25,RAMASTEEL,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2022-08-26,PDSL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-08-30,KRITIKA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-09-01,SOTL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-09-06,DANGEE,15,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 1:2
+2022-09-06,GAIL,1.5,Bonus 1:2
+2022-09-08,BANSWRAS,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2022-09-08,SONATSOFTW,1.3333,Bonus 1:3
+2022-09-13,BAJAJFINSV,10,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share; Bonus 1:1
+2022-09-15,BEL,3,Bonus 2:1
+2022-09-15,RAJMET,1.5,Bonus 1:2
+2022-09-21,ECLERX,1.5,Bonus 1:2
+2022-09-22,CHOICEIN,2,Bonus 1:1
+2022-09-23,BSHSL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-09-23,RUBYMILLS,2,Bonus 1:1
+2022-09-23,SAKSOFT,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-09-27,BHARATGEAR,1.5,Bonus 1:2
+2022-09-28,LANDSMILL,15,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 1:2
+2022-09-28,RAMRAT,2,Bonus 1:1
+2022-09-30,INSECTICID,1.5,Bonus 1:2
+2022-10-03,MOTHERSON,1.5,Bonus 1:2
+2022-10-06,AHLEAST,1.5,Bonus 1:2
+2022-10-07,AJOONI,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-10-10,RUCHIRA,1.1,Bonus 1:10
+2022-10-12,SBCL,1.5,Bonus 1:2
+2022-10-18,HLEGLAS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-10-18,MBAPL,2,Bonus 1:1
+2022-10-19,GLOBAL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2022-10-19,TPLPLASTEH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-10-21,AXITA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-10-27,DIL,2,Bonus 1:1
+2022-10-27,KSHITIJPOL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-10-28,SIKKO,1.5,Bonus 1:2
+2022-10-31,TDPOWERSYS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2022-11-10,NYKAA,6,Bonus 5:1
+2022-11-10,SSWL,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2022-11-11,GPTINFRA,2,Bonus 1:1
+2022-11-16,MSUMI,1.4,Bonus 2:5
+2022-11-21,EASEMYTRIP,8,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share; Bonus 3:1
+2022-11-25,DEVIT,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2022-11-25,MAHSEAMLES,2,Bonus 1:1
+2022-11-30,RAJMET,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2022-12-02,LIKHITHA,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2022-12-08,BLS,2,Bonus 1:1
+2022-12-16,CLEDUCATE,2,Bonus 1:1
+2022-12-16,LANCER,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2022-12-21,SFL,2,Bonus 1:1
+2022-12-22,PRECWIRE,1.5,Bonus 1:2
+2022-12-22,ZIMLAB,3,Bonus 2:1
+2022-12-27,FILATEX,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2023-01-04,SECURCRED,4,Bonus 3:1
+2023-01-06,RAMASTEEL,5,Bonus 4:1
+2023-01-06,SPLPETRO,2,Face Value Split (Sub-Division) - From Rs 4/- Per Share To Rs 2/- Per Share
+2023-01-13,VISHNU,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-01-18,KPIGREEN,2,Bonus 1:1
+2023-01-20,SHRADHA,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2023-01-23,GVPTECH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-02-03,SERVOTECH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-02-15,ACCURACY,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-02-15,VCL,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2023-02-22,IRB,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-02-24,VINNY,23,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 13:10
+2023-03-02,360ONE,4,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share; Bonus 1:1
+2023-03-13,OSIAHYPER,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-03-14,ASTRAL,1.3333,Bonus 1:3
+2023-03-16,MEDICO,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-03-17,HITECH,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-04-10,DEEPINDS,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2023-04-21,TIPSMUSIC,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-04-25,GOYALALUM,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-05-04,APOLLO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-05-11,SIRCA,2,Bonus 1:1
+2023-05-15,VISAKAIND,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-05-19,SRPL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-05-26,RADHIKAJWE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-05-26,VSSL,2,Bonus 1:1
+2023-05-31,LODHA,2,Bonus 1:1
+2023-06-05,HARDWYN,13.3333,Bonus 1:3; Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-06-12,IONEXCHANG,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-06-15,VBL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2023-06-20,BLUESTARCO,2,Bonus 1:1
+2023-06-21,GULPOLY,1.2,Bonus 1:5
+2023-06-21,INDIAMART,2,Bonus 1:1
+2023-06-22,AKI,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-07-04,KANSAINER,1.5,Bonus 1:2
+2023-07-05,BEPL,1.5,Bonus 1:2
+2023-07-05,SADHNANIQ,1.2222,Bonus 2:9
+2023-07-07,ROTO,2,Bonus 1:1
+2023-07-14,APTECHT,1.4,Bonus 2:5
+2023-07-17,THANGAMAYL,2,Bonus 1:1
+2023-07-18,ANMOL,5,Bonus 4:1
+2023-07-24,NDRAUTO,2,Bonus 1:1
+2023-07-24,SHRIPISTON,2,Bonus 1:1
+2023-07-27,MAANALU,4,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share; Bonus 1:1
+2023-07-28,SERVOTECH,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2023-07-31,AKSHAR,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-08-01,KAMOPAINTS,2,Bonus 1:1
+2023-08-03,NINSYS,1.8,Bonus 4:5
+2023-08-04,SARDAEN,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-08-11,IRISDOREME,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-08-18,OSWALSEEDS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-09-01,GNA,2,Bonus 1:1
+2023-09-07,JTLIND,2,Bonus 1:1
+2023-09-11,ADFFOODS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-09-12,POWERGRID,1.3333,Bonus 1:3
+2023-09-15,SARVESHWAR,30,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 2:1
+2023-09-18,JBCHEPHARM,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2023-09-21,PFC,1.25,Bonus 1:4
+2023-09-22,BERGEPAINT,1.2,Bonus 1:5
+2023-09-28,HAL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2023-10-06,FOCUS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-10-06,SURYAROSNI,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2023-10-09,SIGACHI,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-10-10,THEMISMED,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-10-17,GENSOL,3,Bonus 2:1
+2023-10-20,MBAPL,2,Bonus 1:1
+2023-10-23,GEEKAYWIRE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-10-25,KRISHANA,2,Bonus 1:1
+2023-10-26,JAYBARMARU,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2023-10-27,BCLIND,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-10-27,TALBROAUTO,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-11-01,MITTAL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-11-02,CANTABIL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-11-08,DPWIRES,1.1429,Bonus 1:7
+2023-11-09,HPAL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-11-10,HINDCON,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-11-10,MKPL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-11-16,ATALREAL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-11-23,SHAILY,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2023-12-12,SAFARI,2,Bonus 1:1
+2023-12-12,SONATSOFTW,2,Bonus 1:1
+2023-12-14,TPHQ,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2023-12-19,KRITIKA,3,Bonus 2:1
+2023-12-22,AXITA,1.3333,Bonus 1:3
+2023-12-29,HMAAGRO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-01-02,ALLCARGO,4,Bonus 3:1
+2024-01-05,NESTLEIND,10,Face Value Split (Sub-Division) - From Rs10/- Per Share To Re 1/- Per Share
+2024-01-05,PGIL,2,Face Value Split (Sub-Division) - From Rs10/- Per Share To Rs 5/- Per Share
+2024-01-10,COCHINSHIP,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-01-11,ESSENTIA,2,Bonus 1:1
+2024-01-12,NEWGEN,2,Bonus 1:1
+2024-01-19,SBC,1.5,Bonus 1:2
+2024-01-25,DOLPHIN,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-01-30,KANANIIND,2,Bonus 1:1
+2024-02-01,SALASAR,5,Bonus 4:1
+2024-02-02,OSWALSEEDS,1.2,Bonus 1:5
+2024-02-02,SANDUMA,6,Bonus 5:1
+2024-02-15,AKSHAR,1.2,Bonus 1:5
+2024-02-15,KPIGREEN,1.5,Bonus 1:2
+2024-02-20,CHOICEIN,2,Bonus 1:1
+2024-02-22,MASFIN,3,Bonus 2:1
+2024-02-26,RPPL,3,Bonus 2:1
+2024-02-27,DRCSYSTEMS,3,Bonus 2:1
+2024-02-28,FIEMIND,2,Bonus 1:1
+2024-03-05,CGCL,4,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share; Bonus 1:1
+2024-03-07,MANORAMA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-03-15,GAEL,2,Bonus 1:1
+2024-03-15,MKPL,3,Bonus 2:1
+2024-03-19,RAMASTEEL,3,Bonus 2:1
+2024-03-20,ADVANIHOTR,2,Bonus 1:1
+2024-03-20,NRL,1.5,Bonus 1:2
+2024-03-20,PAISALO,2,Bonus 1:1
+2024-03-22,REFEX,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-03-28,MONTEIL,15.4545,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 6:11
+2024-03-28,PERSISTENT,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-04-04,CUPID,20,Bonus 1:1; Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-04-05,BTML,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-04-18,SBGLP,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-04-23,ANUP,2,Bonus 1:1
+2024-04-24,BBL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-05-02,BHAGCHEM,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 1/- Per Share
+2024-05-10,SONAMLTD,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-05-15,CANBK,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-05-17,VARDMNPOLY,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-05-24,BDL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-05-24,GMBREW,1.25,Bonus 1:4
+2024-05-24,INOXWIND,4,Bonus 3:1
+2024-05-24,SDBL,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2024-05-30,BALAXI,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-05-31,DAVANGERE,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-06-10,MOTILALOFS,4,Bonus 3:1
+2024-06-14,KAMOPAINTS,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2024-06-21,BPCL,2,Bonus 1:1
+2024-06-21,HINDPETRO,1.5,Bonus 1:2
+2024-06-21,PREMEXPLN,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-06-27,AURIONPRO,2,Bonus 1:1
+2024-06-27,SHAREINDIA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-06-28,AVONMORE,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 1/- Per Share
+2024-07-02,OIL,1.5,Bonus 1:2
+2024-07-03,GPTINFRA,2,Bonus 1:1
+2024-07-05,REMSONSIND,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-07-05,VERTOZ,20,Bonus 1:1; Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-07-10,PGEL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-07-16,MMFL,2,Bonus 1:1
+2024-07-18,KPIGREEN,2,Face Value Split (Sub-Division) - From Rs10/- Per Share To Rs 5/- Per Share
+2024-07-19,ELECON,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2024-07-23,ALMONDZ,6,Face Value Split (Sub-Division) - From Rs 6/- Per Share To Re 1/- Per Share
+2024-07-25,KSB,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-08-09,AARTECH,3,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share; Bonus 1:2
+2024-08-09,DJML,3,Bonus 2:1
+2024-08-09,FILATFASH,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2024-08-09,KAPSTON,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-08-09,RUSHIL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-08-09,SAKUMA,5,Bonus 4:1
+2024-08-12,GRPLTD,4,Bonus 3:1
+2024-08-13,EIHAHOTELS,2,Bonus 1:1
+2024-08-23,CDSL,2,Bonus 1:1
+2024-09-05,SAPPHIRE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-09-06,VSTIND,11,Bonus 10:1
+2024-09-11,ANDHRAPAP,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-09-12,BIGBLOC,2,Bonus 1:1
+2024-09-12,VBL,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2024-09-13,KIMS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-09-13,MONARCH,2,Bonus 1:1
+2024-09-13,SPORTKING,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-09-17,RPPL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-09-19,NDL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-09-19,SAKSOFT,1.25,Bonus 1:4
+2024-09-20,AXITA,1.3333,Bonus 1:3
+2024-09-20,MINDTECK,1.25,Bonus 1:4
+2024-09-20,PHOENIXLTD,2,Bonus 1:1
+2024-09-20,RITES,2,Bonus 1:1
+2024-09-20,UEL,1.25,Bonus 1:4
+2024-09-25,NDRAUTO,2,Bonus 1:1
+2024-09-27,SANGHVIMOV,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2024-10-04,GPIL,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2024-10-07,NBCC,1.5,Bonus 1:2
+2024-10-08,POWERMECH,2,Bonus 1:1
+2024-10-09,JINDALSAW,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2024-10-15,VAISHALI,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share; Bonus 1:1
+2024-10-16,POCL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-10-18,HEGAM,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-10-25,SUKHJITS,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-10-28,DRREDDY,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2024-10-28,RELIANCE,2,Bonus 1:1
+2024-10-30,JASH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-11-05,PREMIERPOL,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2024-11-08,MOTISONS,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-11-08,ROTO,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2024-11-12,WEL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-11-14,JTLIND,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2024-11-25,SHAKTIPUMP,6,Bonus 5:1
+2024-11-29,EASEMYTRIP,2,Bonus 1:1
+2024-11-29,RPEL,2,Bonus 1:1
+2024-12-03,DIACABS,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-12-03,WIPRO,2,Bonus 1:1
+2024-12-05,TARACHAND,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2024-12-10,GLOBAL,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2024-12-10,SHRADHA,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2024-12-13,EXXARO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-12-16,PCJEWELLER,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2024-12-16,SKYGOLD,10,Bonus 9:1
+2024-12-20,LINC,4,Bonus 1:1; Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-12-27,HARDWYN,1.4,Bonus 2:5
+2024-12-27,MAZDOCK,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2024-12-27,NMDC,3,Bonus 2:1
+2024-12-30,BANCOINDIA,2,Bonus 1:1
+2025-01-01,SURYAROSNI,2,Bonus 1:1
+2025-01-03,GARFIBRES,5,Bonus 4:1
+2025-01-03,KPIGREEN,1.5,Bonus 1:2
+2025-01-08,JAGSNPHARM,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2025-01-08,KAMDHENU,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-01-10,SHRIRAMFIN,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-01-17,JAIBALAJI,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-01-17,KITEX,3,Bonus 2:1
+2025-01-20,NAVA,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-01-28,MAZDA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-01-31,IGL,2,Bonus 1:1
+2025-01-31,JBMA,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-01-31,SENCO,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-02-04,REDTAPE,4,Bonus 3:1
+2025-02-06,KSOLVES,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-02-07,AGIIL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-02-07,RAMAPHO,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-02-12,TTL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-02-14,TARIL,2,Bonus 1:1
+2025-02-18,KOTHARIPRO,2,Bonus 1:1
+2025-02-28,JINDWORLD,5,Bonus 4:1
+2025-03-04,COASTCORP,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-03-04,MGEL,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-03-05,ANANDRATHI,2,Bonus 1:1
+2025-03-10,SBC,1.5,Bonus 1:2
+2025-03-11,IOLCP,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-03-21,GREENLAM,2,Bonus 1:1
+2025-04-04,DHARAN,2,Bonus 1:1
+2025-04-07,SIEMENS,1.7523,"Price adjustment: one-day fall of 43% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2025-04-17,AFIL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-04-24,NAVKARURB,2.5,Bonus 3:2
+2025-04-25,ACUTAAS,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-05-02,UNITEDPOLY,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-05-07,NAUKRI,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-05-09,NAVKARURB,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-05-23,BSE,3,Bonus 2:1
+2025-05-30,UEL,1.68,Bonus 17:25
+2025-06-04,COFORGE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-06-10,VESUVIUS,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-06-13,VIMTALABS,2,Bonus 1:1
+2025-06-16,BAJFINANCE,10,Bonus 4:1; Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-06-23,VMART,4,Bonus 3:1
+2025-07-04,CONCOR,1.25,Bonus 1:4
+2025-07-04,IRISDOREME,2,Bonus 1:1
+2025-07-04,PARAS,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-07-04,SHARDAMOTR,2,Bonus 1:1
+2025-07-11,DYCL,2,Bonus 1:1
+2025-07-11,ROTO,3,Bonus 2:1
+2025-07-15,ANUHPHR,2,Bonus 1:1
+2025-07-16,ASHOKLEY,2,Bonus 1:1
+2025-07-18,IFGLEXPOR,2,Bonus 1:1
+2025-07-18,INDOTHAI,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-07-18,MOTHERSON,1.5,Bonus 1:2
+2025-07-18,MSUMI,1.5,Bonus 1:2
+2025-07-25,KELLTONTEC,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2025-08-08,NESTLEIND,2,Bonus 1:1
+2025-08-12,INDIAGLYCO,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-08-14,VRLLOG,2,Bonus 1:1
+2025-08-21,DEVIT,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2025-08-25,AARON,2,Bonus 1:1
+2025-08-26,HDFCBANK,2,Bonus 1:1
+2025-08-26,KARURVYSYA,1.2,Bonus 1:5
+2025-08-29,STEELCAS,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2025-09-01,PAVNAIND,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-09-11,PATANJALI,3,Bonus 2:1
+2025-09-12,FISCHER,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-09-16,GODFRYPHLP,3,Bonus 2:1
+2025-09-18,ZYDUSWELL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-09-19,TFCILTD,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-09-22,ADANIPOWER,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-09-22,SANDUMA,3,Bonus 2:1
+2025-09-23,PIDILITIND,2,Bonus 1:1
+2025-09-23,TIMETECHNO,2,Bonus 1:1
+2025-09-26,NAZARA,4,Bonus 1:1; Face Value Split (Sub-Division) - From Rs 4/- Per Share To Rs 2/- Per Share
+2025-09-26,RMDRIP,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-10-03,SHILPAMED,2,Bonus 1:1
+2025-10-03,SUMEETINDS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-10-06,SIGMA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-10-10,AGIIL,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2025-10-10,LGHL,2.4,Bonus 7:5
+2025-10-10,UEL,3,Bonus 2:1
+2025-10-13,UNIVASTU,3,Bonus 2:1
+2025-10-14,GOKULAGRO,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-10-14,TATAINVEST,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-10-14,TATAMOTORS,1.6709,"Price adjustment: one-day fall of 40% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2025-10-17,ABINFRA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-10-17,ROLEXRINGS,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-10-30,GEEKAYWIRE,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-10-31,FCL,10,Bonus 4:1; Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2025-11-03,BEML,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-11-14,SMCGLOBAL,2,Bonus 1:1
+2025-11-14,WEBELSOLAR,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-11-26,HDFCAMC,2,Bonus 1:1
+2025-11-27,SIKKO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2025-11-28,THYROCARE,3,Bonus 2:1
+2025-12-05,CAMS,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-12-08,SIKKO,2,Bonus 1:1
+2025-12-12,BECTORFOOD,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-12-12,BHARATRAS,4,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share; Bonus 1:1
+2025-12-15,MONEYBOXX,2,Bonus 1:1
+2025-12-19,LALPATHLAB,2,Bonus 1:1
+2025-12-22,KMEW,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2025-12-24,GRMOVER,3,Bonus 2:1
+2025-12-26,NUVAMA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2025-12-26,RAMRAT,2,Bonus 1:1
+2026-01-02,MCX,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-01-05,ORIENTTECH,1.1,Bonus 1:10
+2026-01-12,SKMEGGPROD,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2026-01-13,AIIL,5,Bonus 4:1
+2026-01-14,AJMERA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-01-14,KOTAKBANK,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2026-01-16,BESTAGRO,15,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share; Bonus 1:2
+2026-02-13,AXITA,1.1,Bonus 1:10
+2026-02-13,DELPHIFX,15,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share; Bonus 2:1
+2026-02-26,ANGELONE,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-02-27,INFOBEAN,4,Bonus 3:1
+2026-03-02,VGL,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2026-03-05,AQYLON,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-03-06,KAPSTON,1.5,Bonus 1:2
+2026-03-06,SILVERTUC,10,Bonus 1:1; Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-03-09,CUPID,5,Bonus 4:1
+2026-03-13,ECLERX,2,Bonus 1:1
+2026-03-20,METROPOLIS,4,Bonus 3:1
+2026-03-24,KILITCH,2,Bonus 1:1
+2026-03-25,V2RETAIL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-03-27,HIRECT,2,Bonus 1:1
+2026-03-30,IRB,2,Bonus 1:1
+2026-04-02,RNBDENIMS,3,Bonus 1:2; Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2026-04-10,RMDRIP,1.7143,Bonus 5:7
+2026-04-17,PASHUPATI,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-04-24,AHCL,10,Bonus 1:1; Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-04-30,VEDL,2.8488,"Price adjustment: one-day fall of 65% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2026-05-05,AVROIND,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-05-29,LEMERITE,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-05-29,LICI,2,Bonus 1:1
+2026-06-03,ANANDRATHI,2,Bonus 1:1
+2026-06-04,TRENT,1.5,Bonus 1:2
+2026-06-05,E2E,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-06-12,CUB,1.3333,Bonus 1:3
+2026-06-17,BRIGADE,1.3333,Bonus 1:3
+2026-06-19,DBEIL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-06-24,KOTYARK,11,Bonus 10:1
+2026-06-24,ZFCVINDIA,6,Bonus 5:1
+2026-07-03,KRISHANA,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-07-03,MBAPL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-07-10,GOLDIAM,1.3333,Bonus 1:3
+2026-07-10,MWL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-07-21,POCL,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2026-07-24,JLHL,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-07-28,HARDWYN,1.4,Bonus 2:5
+2026-07-31,NARMADA,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2026-08-05,TEMBO,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-08-18,KIRLPNU,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2026-08-21,GOODLUCK,3,Bonus 2:1
+2026-08-24,TDPOWERSYS,2,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share
+2026-08-25,CORDELIA,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-09-04,TCC,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-09-07,HEG,2.6754,"Price adjustment: one-day fall of 63% with no recorded corporate action (likely a demerger); prices restated, EPS not"
+2026-09-11,PGIL,2,Bonus 1:1
+2026-09-22,TAALTECH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-09-28,AASTHA,2,Bonus 1:1
+2026-10-06,BLSE,2,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
+2026-10-08,BUILDPRO,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-10-09,MOLDTECH,2,Bonus 1:1
+2026-10-09,MOLDTKPAC,2,Bonus 1:1
+2026-10-16,BANSALWIRE,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2026-10-22,JSWDULUX,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-10-23,AZADIND,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-11-04,CONCORDBIO,2,Bonus 1:1
+2026-11-05,GNRL,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-11-06,KMEW,5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
+2026-11-13,PASHUPATI,2.5,Bonus 3:2
+2026-11-16,BNAGROCHEM,10,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Re 1/- Per Share
+2026-11-27,VGL,2.5,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share
+2026-11-30,INTERARCH,5,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-11-30,TECHM,2,Bonus 1:1
