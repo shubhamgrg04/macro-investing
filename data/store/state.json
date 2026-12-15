@@ -1,5 +1,5 @@
 {
- "actions_through": "2026-11-25",
+ "actions_through": "2026-12-15",
  "closed": [
   "2020-02-21",
   "2020-03-10",
@@ -99,7 +99,10 @@
   "2026-11-10",
   "2026-11-14",
   "2026-11-15",
-  "2026-11-21"
+  "2026-11-21",
+  "2026-11-24",
+  "2026-12-05",
+  "2026-12-06"
  ],
  "constituents": {
   "nifty100": [
@@ -1596,11 +1599,6 @@
     "industry": "Healthcare",
     "name": "Dr. Reddy's Laboratories Ltd.",
     "symbol": "DRREDDY"
-   },
-   {
-    "industry": "Capital Goods",
-    "name": "Dummy HEG Ltd.",
-    "symbol": "DUMMYHEG"
    },
    {
     "industry": "Fast Moving Consumer Goods",
@@ -6709,11 +6707,6 @@
     "symbol": "LALPATHLAB"
    },
    {
-    "industry": "Capital Goods",
-    "name": "Dummy HEG Ltd.",
-    "symbol": "DUMMYHEG"
-   },
-   {
     "industry": "Fast Moving Consumer Goods",
     "name": "E.I.D. Parry (India) Ltd.",
     "symbol": "EIDPARRY"
@@ -7565,6 +7558,6 @@
    }
   ]
  },
- "constituents_at": "2026-11-25",
+ "constituents_at": "2026-12-15",
  "no_bhav": []
 }
